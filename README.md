@@ -6,7 +6,7 @@
 
 A modern, modular UI library for Roblox, written in Luau.
 
-[Source repository](https://github.com/ShimiYaBoi/AstraFlow-UI) · [Live roadmap](https://shimiyaboi.github.io/AstraFlow-UI/) · [Report an issue](https://github.com/ShimiYaBoi/AstraFlow-Docs/issues)
+[Website](https://shimiyaboi.github.io/AstraFlow-Docs/) · [Source repository](https://github.com/ShimiYaBoi/AstraFlow-UI) · [Live roadmap](https://shimiyaboi.github.io/AstraFlow-UI/) · [Report an issue](https://github.com/ShimiYaBoi/AstraFlow-Docs/issues)
 
 </div>
 
@@ -19,7 +19,7 @@ AstraFlow UI is designed to make it easy to create polished, responsive interfac
 This repository is dedicated to the documentation website, separate from the library's source code and distribution.
 
 > [!NOTE]
-> The documentation website is under construction. The development roadmap is already available at the link above.
+> The [documentation landing page](https://shimiyaboi.github.io/AstraFlow-Docs/) is live. The full API documentation is under construction; the development roadmap is available.
 
 ## Documentation
 
@@ -41,7 +41,7 @@ Each API reference page is intended to include copyable Luau examples, configura
 
 The site is planned for **[Astro Starlight](https://starlight.astro.build/)**, with a dark theme, AstraFlow-inspired violet accents and searchable documentation.
 
-The existing roadmap and its license have been copied into `public/roadmap/` in preparation for the documentation site. Until the new site is published, the [original live roadmap](https://shimiyaboi.github.io/AstraFlow-UI/) remains the current source of milestone progress.
+The landing page is published through GitHub Pages. The existing roadmap and its license have been copied into `public/roadmap/`; the [original live roadmap](https://shimiyaboi.github.io/AstraFlow-UI/) remains the current source of milestone progress while we prepare the full Starlight site.
 
 ## Contributing
 
