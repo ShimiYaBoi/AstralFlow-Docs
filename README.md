@@ -6,7 +6,7 @@
 
 A modern, modular UI library for Roblox, written in Luau.
 
-[Website](https://shimiyaboi.github.io/AstralFlow-Docs/) · [Source repository](https://github.com/ShimiYaBoi/AstraFlow-UI) · [Live roadmap](https://shimiyaboi.github.io/AstralFlow-Docs/roadmap/) · [Report an issue](https://github.com/ShimiYaBoi/AstraFlow-Docs/issues)
+[Website](https://shimiyaboi.github.io/AstralFlow-Docs/) · [Docs demo](https://shimiyaboi.github.io/AstralFlow-Docs/docs/) · [Source repository](https://github.com/ShimiYaBoi/AstraFlow-UI) · [Live roadmap](https://shimiyaboi.github.io/AstralFlow-Docs/roadmap/) · [Report an issue](https://github.com/ShimiYaBoi/AstraFlow-Docs/issues)
 
 </div>
 
@@ -19,7 +19,7 @@ AstraFlow UI is designed to make it easy to create polished, responsive interfac
 This repository is dedicated to the documentation website, separate from the library's source code and distribution.
 
 > [!NOTE]
-> The [documentation landing page](https://shimiyaboi.github.io/AstralFlow-Docs/) is live. The full API documentation is under construction; the development roadmap is available.
+> The [documentation demo](https://shimiyaboi.github.io/AstralFlow-Docs/docs/) is live and uses the historical `0.1.0-alpha` API snapshot. It is a design preview, not the current or final API reference. The development roadmap remains live.
 
 ## Documentation
 
@@ -39,7 +39,7 @@ Each API reference page is intended to include copyable Luau examples, configura
 
 ## Website
 
-The site is planned for **[Astro Starlight](https://starlight.astro.build/)**, with a dark theme, AstraFlow-inspired violet accents and searchable documentation.
+The planned full site is **[Astro Starlight](https://starlight.astro.build/)**. The current static [documentation demo](https://shimiyaboi.github.io/AstralFlow-Docs/docs/) previews a responsive violet-accented design with searchable API reference, copyable Luau examples, light and dark themes, and per-page navigation. Its HTML, CSS, JavaScript and historical Markdown source live under [`gh-pages/docs/`](https://github.com/ShimiYaBoi/AstralFlow-Docs/tree/gh-pages/docs).
 
 The landing page is published through GitHub Pages. The [live roadmap](https://shimiyaboi.github.io/AstralFlow-Docs/roadmap/) is published here and updated automatically every four hours when verified progress changes. The canonical HTML and license live in the [`gh-pages/roadmap/`](https://github.com/ShimiYaBoi/AstralFlow-Docs/tree/gh-pages/roadmap) directory. The future Starlight build should use that canonical roadmap rather than a separate snapshot.
 
