@@ -1,0 +1,3392 @@
+<!DOCTYPE html><html lang="en" data-theme="dark"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="AstralFlow UI reference preview with historical API documentation, searchable examples and component reference."><title>AstralFlow UI · Documentation preview</title><link rel="stylesheet" href="style.css"><script>try{document.documentElement.dataset.theme=localStorage.getItem('astral-docs-theme')||'dark'}catch(e){}</script></head><body><a class="skip" href="#main">Skip to content</a><header class="topbar"><button id="menu" class="icon-button mobile" type="button" aria-label="Open navigation" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button><a class="brand" href="#overview"><span class="logo"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 2 30 16 16 30 2 16 16 2Z" stroke="currentColor" stroke-width="1.6"/><path d="M16 7v18M7 16h18" stroke="currentColor" stroke-width="1.5"/><circle cx="16" cy="16" r="4.5" fill="currentColor"/></svg></span><span>AstralFlow <b>UI</b><small>DOCUMENTATION</small></span></a><button class="search-trigger" id="search-trigger" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><span>Search documentation</span><kbd>Ctrl K</kbd></button><nav class="header-links" aria-label="Useful links"><a href="../">Home</a><a href="../roadmap/">Roadmap</a><a class="github" href="https://github.com/ShimiYaBoi/AstraFlow-UI" aria-label="Source repository"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.3-4.3-2.2-6-2.7M15 22v-3.4a3 3 0 0 0-.8-2.3c2.7-.3 5.6-1.3 5.6-6A4.7 4.7 0 0 0 18.5 7a4.4 4.4 0 0 0-.1-3.4S17.3 3.3 15 5a13 13 0 0 0-6 0C6.7 3.3 5.6 3.6 5.6 3.6A4.4 4.4 0 0 0 5.5 7a4.7 4.7 0 0 0-1.3 3.3c0 4.7 2.9 5.7 5.6 6A3 3 0 0 0 9 18.6V22"/></svg></a></nav><button class="icon-button" id="theme" type="button" aria-label="Switch color theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button></header><div class="layout"><aside id="sidebar" aria-label="Documentation navigation"><div class="sidebar-top"><div class="version"><span class="status-dot"></span> 0.1.0-alpha <span>Snapshot</span></div><span class="sidebar-caption">REFERENCE</span></div><div class="nav-group"><h2>Start here</h2><a href="#overview" data-page="overview">Overview</a><a href="#getting-started" data-page="getting-started">Getting started</a></div><div class="nav-group"><h2>Core API</h2><a href="#library" data-page="library">Library</a><a href="#window" data-page="window">Window</a><a href="#tab" data-page="tab">Tab</a><a href="#section" data-page="section">Section</a></div><div class="nav-group"><h2>Components</h2><a href="#components" data-page="components">Components</a><a href="#button" data-page="button">Button</a><a href="#toggle" data-page="toggle">Toggle</a><a href="#slider" data-page="slider">Slider</a><a href="#input" data-page="input">Input</a><a href="#dropdown" data-page="dropdown">Dropdown</a><a href="#label" data-page="label">Label</a><a href="#paragraph" data-page="paragraph">Paragraph</a><a href="#divider" data-page="divider">Divider</a><a href="#keybind" data-page="keybind">Keybind</a><a href="#colorpicker" data-page="colorpicker">ColorPicker</a><a href="#progressbar" data-page="progressbar">ProgressBar</a></div><div class="nav-group"><h2>Overlays</h2><a href="#notifications" data-page="notifications">Notifications</a><a href="#modal-dialogs" data-page="modal-dialogs">Modal dialogs</a><a href="#standalone-popups" data-page="standalone-popups">Standalone popups</a></div><div class="nav-group"><h2>Reference</h2><a href="#shared-interaction-and-lifecycle" data-page="shared-interaction-and-lifecycle">Shared interaction and
+lifecycle</a><a href="#keybind-management" data-page="keybind-management">Keybind management</a><a href="#shared-types" data-page="shared-types">Shared types</a><a href="#whats-outside-this-snapshot" data-page="whats-outside-this-snapshot">What&#x27;s outside this snapshot</a></div><div class="sidebar-foot"><a href="../roadmap/">Development roadmap ↗</a><a href="../">Documentation hub ↗</a></div></aside><button id="scrim" aria-label="Close navigation" hidden></button><main id="main" tabindex="-1"><div class="notice"><span class="notice-icon">!</span><div><strong>Historical API • Demo website</strong><p>Examples use an older snapshot, not the current release. <a href="#about-this-preview">Learn more</a></p></div></div><article class="doc-page overview" id="overview" data-title="Overview" data-group="Start here"><div class="breadcrumb">Start here <span>/</span> Overview</div><div class="hero-label"><span class="status-dot"></span> DOCUMENTATION PREVIEW <span class="hero-slash">/</span> 0.1.0 ALPHA SNAPSHOT</div><h1>Build UI.<br><span>Make it Astral.</span></h1><p class="hero-lead">A modular Roblox UI library for expressive interfaces. Explore the API, learn the fundamentals, and discover powerful components.</p><div class="hero-actions"><a class="primary" href="#getting-started">Get started <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><a class="secondary" href="#components">Browse components</a></div><div class="hero-preview" aria-label="Illustrative AstraFlow window mockup"><div class="mini-title"><span><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 2 30 16 16 30 2 16 16 2Z" stroke="currentColor" stroke-width="1.6"/><path d="M16 7v18M7 16h18" stroke="currentColor" stroke-width="1.5"/><circle cx="16" cy="16" r="4.5" fill="currentColor"/></svg></span><strong>AstralFlow</strong><small>UI PREVIEW</small><span class="mini-lights">● &nbsp;− &nbsp;×</span></div><div class="mini-content"><div class="mini-nav"><div class="mini-active">◈ &nbsp; General</div><div>◉ &nbsp; Appearance</div><div>⚙ &nbsp; Settings</div></div><div class="mini-panel"><span class="mini-label">GENERAL</span><div class="mini-row"><span><b>Notifications</b><small>Show toast feedback</small></span><i class="mini-switch"></i></div><div class="mini-row"><span><b>Interface opacity</b><small>Adjust visibility</small></span><i class="mini-slider"></i><em>75%</em></div><div class="mini-row"><span><b>Theme</b><small>Choose your style</small></span><span class="mini-select">Dark &nbsp;⌄</span></div></div></div></div><h2 id="explore-reference">Explore the reference</h2><div class="cards"><a class="card" href="#getting-started"><span class="card-kicker">01 / LEARN</span><strong>Getting started <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></strong><span>Set up the library in Roblox Studio and build your first interface.</span></a><a class="card" href="#window"><span class="card-kicker">02 / CORE</span><strong>Window <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></strong><span>Configure, resize and manage your windows.</span></a><a class="card" href="#components"><span class="card-kicker">03 / UI</span><strong>Components <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></strong><span>Explore the full collection of documented controls.</span></a><a class="card" href="#notifications"><span class="card-kicker">04 / OVERLAYS</span><strong>Notifications <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></strong><span>Send feedback with toasts and global notification settings.</span></a></div><h2 id="about-this-preview">About this preview</h2><p>This is a design demo using the existing historical API document from the library repository. It is not the current or final API specification. The original snapshot references commit <a href="https://github.com/ShimiYaBoi/AstraFlow-UI/tree/a567a49d463c59554b02a6699d96e0aaecc7cff6cb23b71debf2f98e3b7c887b"><code>a567a49</code></a>. Later Home, loading, mobile and theme changes may differ.</p><p>Read the <a href="../roadmap/">live development roadmap</a> for current project progress or view the <a href="reference.md">original Markdown snapshot</a>.</p><div class="pagination"><span></span><a class="next" href="#getting-started"><small>Next →</small><b>Getting started</b></a></div></article><article class="doc-page" id="getting-started" data-title="Getting started" data-group="Start here" hidden><div class="breadcrumb">Start here <span>/</span> Getting started</div><h1>Getting started</h1><p class="page-lead">Set up the library in Roblox Studio and build your first interface.</p><p>In Roblox Studio, sync <code>src</code> into
+<code>ReplicatedStorage</code> as an <code>AstralFlow</code>
+ModuleScript (<code>src/init.lua</code>) with the remaining source
+folders and modules beneath it. Run the following from a
+<strong>LocalScript</strong> in
+<code>StarterPlayer &gt; StarterPlayerScripts</code>. For the
+single-file build, put <code>dist/AstralFlow.lua</code> in a
+ModuleScript named <code>AstralFlowStandalone</code> and change the name
+in the first line. Pick one distribution per client.</p>
+<div class="code-block"><div class="code-header"><span><i></i> Luau</span><button class="copy" type="button"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg><span>Copy</span></button></div><pre><code><span class="kd">local</span><span class="w"> </span><span class="nv">Library</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">require</span><span class="p">(</span><span class="nv">game</span><span class="p">:</span><span class="nf">GetService</span><span class="p">(</span><span class="s2">"ReplicatedStorage"</span><span class="p">):</span><span class="nf">WaitForChild</span><span class="p">(</span><span class="s2">"AstralFlow"</span><span class="p">))</span>
+<span class="kd">local</span><span class="w"> </span><span class="nv">Window</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">Library</span><span class="p">:</span><span class="nf">CreateWindow</span><span class="p">({</span>
+<span class="w">    </span><span class="nv">Title</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"AstralFlow UI"</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">Icon</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"orbit"</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">Theme</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Dark"</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">Size</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">Vector2</span><span class="p">.</span><span class="nf">new</span><span class="p">(</span><span class="mi">680</span><span class="p">,</span><span class="w"> </span><span class="mi">440</span><span class="p">),</span>
+<span class="p">})</span>
+<span class="kd">local</span><span class="w"> </span><span class="nv">Tab</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">Window</span><span class="p">:</span><span class="nf">CreateTab</span><span class="p">({</span><span class="nv">Name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Main"</span><span class="p">,</span><span class="w"> </span><span class="nv">Icon</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"settings"</span><span class="p">})</span>
+<span class="kd">local</span><span class="w"> </span><span class="nv">Section</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">Tab</span><span class="p">:</span><span class="nf">CreateSection</span><span class="p">({</span><span class="nv">Name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"General"</span><span class="p">})</span>
+<span class="nv">Section</span><span class="p">:</span><span class="nf">CreateButton</span><span class="p">({</span>
+<span class="w">    </span><span class="nv">Name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Notify"</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">Callback</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kr">function</span><span class="p">()</span>
+<span class="w">        </span><span class="nv">Library</span><span class="p">:</span><span class="nf">Notify</span><span class="p">({</span><span class="nv">Title</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Success"</span><span class="p">,</span><span class="w"> </span><span class="nv">Type</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Success"</span><span class="p">})</span>
+<span class="w">    </span><span class="kr">end</span><span class="p">,</span>
+<span class="p">})</span>
+</code></pre></div><p>Build a UI in this order: <strong>Library → Window → Tab → Section →
+Component</strong>. Components are created on sections, not directly on
+tabs. Toasts and popups can be created before any window; modal dialogs
+need a window.</p>
+<div class="pagination"><a href="#overview"><small>← Previous</small><b>Overview</b></a><a class="next" href="#library"><small>Next →</small><b>Library</b></a></div></article><article class="doc-page" id="library" data-title="Library" data-group="Core API" hidden><div class="breadcrumb">Core API <span>/</span> Library</div><h1>Library</h1><p class="page-lead">Global library methods, configuration and lifecycle.</p><p><code>Library.Name</code> and <code>Library.Version</code> expose the
+library name and version. Built-in themes are Dark and Light.</p>
+<div class="code-block"><div class="code-header"><span><i></i> Luau</span><button class="copy" type="button"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg><span>Copy</span></button></div><pre><code><span class="nv">Library</span><span class="p">:</span><span class="nf">SetDefaultTheme</span><span class="p">(</span><span class="s2">"Dark"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="nv">Library</span><span class="p">:</span><span class="nf">GetVersion</span><span class="p">())</span>
+</code></pre></div><h2 id="library--public-methods">Public methods</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Library reference table"><table>
+<thead>
+<tr class="header">
+<th>Method</th>
+<th>Parameters and return</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="library--table-4-row-1">
+<td><code>Library:CreateWindow</code></td>
+<td><code>(Config: WindowConfig?): WindowObject</code></td>
+</tr>
+<tr class="even" id="library--table-4-row-2">
+<td><code>Library:GetWindows</code></td>
+<td><code>(): { WindowObject }</code></td>
+</tr>
+<tr class="odd" id="library--table-4-row-3">
+<td><code>Library:GetWindowCount</code></td>
+<td><code>(): number</code></td>
+</tr>
+<tr class="even" id="library--table-4-row-4">
+<td><code>Library:SetKeybindConflictPolicy</code></td>
+<td><code>(Policy: KeybindConflictPolicy): boolean</code></td>
+</tr>
+<tr class="odd" id="library--table-4-row-5">
+<td><code>Library:GetKeybindConflictPolicy</code></td>
+<td><code>(): KeybindConflictPolicy</code></td>
+</tr>
+<tr class="even" id="library--table-4-row-6">
+<td><code>Library:GetKeybinds</code></td>
+<td><code>(): {KeybindBinding}</code></td>
+</tr>
+<tr class="odd" id="library--table-4-row-7">
+<td><code>Library:GetKeybindCount</code></td>
+<td><code>(): number</code></td>
+</tr>
+<tr class="even" id="library--table-4-row-8">
+<td><code>Library:GetKeybindsForKey</code></td>
+<td><code>(Key: Enum.KeyCode?): {KeybindBinding}</code></td>
+</tr>
+<tr class="odd" id="library--table-4-row-9">
+<td><code>Library:HasKeybindConflict</code></td>
+<td><code>(Key: Enum.KeyCode?): boolean</code></td>
+</tr>
+<tr class="even" id="library--table-4-row-10">
+<td><code>Library:GetKeybindConflicts</code></td>
+<td><code>(): {KeybindConflict}</code></td>
+</tr>
+<tr class="odd" id="library--table-4-row-11">
+<td><code>Library:Notify</code></td>
+<td><code>(Config: NotificationConfig?): NotificationObject</code></td>
+</tr>
+<tr class="even" id="library--table-4-row-12">
+<td><code>Library:GetNotifications</code></td>
+<td><code>(): { NotificationObject }</code></td>
+</tr>
+<tr class="odd" id="library--table-4-row-13">
+<td><code>Library:GetNotificationCount</code></td>
+<td><code>(): number</code></td>
+</tr>
+<tr class="even" id="library--table-4-row-14">
+<td><code>Library:GetVisibleNotifications</code></td>
+<td><code>(): { NotificationObject }</code></td>
+</tr>
+<tr class="odd" id="library--table-4-row-15">
+<td><code>Library:GetVisibleNotificationCount</code></td>
+<td><code>(): number</code></td>
+</tr>
+<tr class="even" id="library--table-4-row-16">
+<td><code>Library:GetQueuedNotifications</code></td>
+<td><code>(): { NotificationObject }</code></td>
+</tr>
+<tr class="odd" id="library--table-4-row-17">
+<td><code>Library:GetQueuedNotificationCount</code></td>
+<td><code>(): number</code></td>
+</tr>
+<tr class="even" id="library--table-4-row-18">
+<td><code>Library:GetMaxVisibleNotifications</code></td>
+<td><code>(): number</code></td>
+</tr>
+<tr class="odd" id="library--table-4-row-19">
+<td><code>Library:ClearNotifications</code></td>
+<td><code>()</code></td>
+</tr>
+<tr class="even" id="library--table-4-row-20">
+<td><code>Library:SetMaxVisibleNotifications</code></td>
+<td><code>(Value: number)</code></td>
+</tr>
+<tr class="odd" id="library--table-4-row-21">
+<td><code>Library:ConfigureNotifications</code></td>
+<td><code>(Config: NotificationConfiguration)</code></td>
+</tr>
+<tr class="even" id="library--table-4-row-22">
+<td><code>Library:GetNotificationConfiguration</code></td>
+<td><code>(): NotificationConfiguration</code></td>
+</tr>
+<tr class="odd" id="library--table-4-row-23">
+<td><code>Library:ResetNotificationConfiguration</code></td>
+<td><code>()</code></td>
+</tr>
+<tr class="even" id="library--table-4-row-24">
+<td><code>Library:CreatePopup</code></td>
+<td><code>(Config: PopupConfig?): PopupObject</code></td>
+</tr>
+<tr class="odd" id="library--table-4-row-25">
+<td><code>Library:Popup</code></td>
+<td><code>(Config: PopupConfig?): PopupObject</code></td>
+</tr>
+<tr class="even" id="library--table-4-row-26">
+<td><code>Library:GetPopups</code></td>
+<td><code>(): { PopupObject }</code></td>
+</tr>
+<tr class="odd" id="library--table-4-row-27">
+<td><code>Library:GetPopupCount</code></td>
+<td><code>(): number</code></td>
+</tr>
+<tr class="even" id="library--table-4-row-28">
+<td><code>Library:DestroyAllPopups</code></td>
+<td><code>()</code></td>
+</tr>
+<tr class="odd" id="library--table-4-row-29">
+<td><code>Library:DestroyAll</code></td>
+<td><code>()</code></td>
+</tr>
+<tr class="even" id="library--table-4-row-30">
+<td><code>Library:RegisterTheme</code></td>
+<td><code>(Name: string, Colors: Palette)</code></td>
+</tr>
+<tr class="odd" id="library--table-4-row-31">
+<td><code>Library:GetThemes</code></td>
+<td><code>(): { string }</code></td>
+</tr>
+<tr class="even" id="library--table-4-row-32">
+<td><code>Library:GetTheme</code></td>
+<td><code>(Name: string?): Palette</code></td>
+</tr>
+<tr class="odd" id="library--table-4-row-33">
+<td><code>Library:SetDefaultTheme</code></td>
+<td><code>(Name: string)</code></td>
+</tr>
+<tr class="even" id="library--table-4-row-34">
+<td><code>Library:GetDefaultTheme</code></td>
+<td><code>(): string</code></td>
+</tr>
+<tr class="odd" id="library--table-4-row-35">
+<td><code>Library:SetTheme</code></td>
+<td><code>(Name: string)</code></td>
+</tr>
+<tr class="even" id="library--table-4-row-36">
+<td><code>Library:GetVersion</code></td>
+<td><code>(): string</code></td>
+</tr>
+<tr class="odd" id="library--table-4-row-37">
+<td><code>Library:GetIcon</code></td>
+<td><code>(Name: string): Icons.IconData?</code></td>
+</tr>
+<tr class="even" id="library--table-4-row-38">
+<td><code>Library:GetIcons</code></td>
+<td><code>(): { string }</code></td>
+</tr>
+<tr class="odd" id="library--table-4-row-39">
+<td><code>Library:HasIcon</code></td>
+<td><code>(Name: string): boolean</code></td>
+</tr>
+</tbody>
+</table>
+</div><p>See <a href="#notifications">Notifications</a>, <a href="#standalone-popups">Standalone popups</a>, and <a href="#keybind-management">Keybind management</a> for lifecycle and
+configuration details.</p>
+<p><code>SetDefaultTheme</code> sets the default for subsequent windows.
+<code>SetTheme</code> also updates existing windows, popups and the
+global notification palette (subject to notification overrides).
+SetDefaultTheme also refreshes the notification palette when its queue
+is empty. <code>DestroyAll</code> closes all windows, destroys popups
+and clears global notifications; the library can be reused afterward.
+Notification configuration and keybind conflict policy persist.</p>
+<div class="pagination"><a href="#getting-started"><small>← Previous</small><b>Getting started</b></a><a class="next" href="#window"><small>Next →</small><b>Window</b></a></div></article><article class="doc-page" id="window" data-title="Window" data-group="Core API" hidden><div class="breadcrumb">Core API <span>/</span> Window</div><h1>Window</h1><p class="page-lead">Configure, resize and manage your windows.</p><blockquote>
+<p>The main panel for tabs and settings. Its toggle key hides or shows
+it without closing it.</p>
+</blockquote>
+<div class="code-block"><div class="code-header"><span><i></i> Luau</span><button class="copy" type="button"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg><span>Copy</span></button></div><pre><code><span class="kd">local</span><span class="w"> </span><span class="nv">Window</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">Library</span><span class="p">:</span><span class="nf">CreateWindow</span><span class="p">({</span>
+<span class="w">    </span><span class="nv">Title</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Settings"</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">Size</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">Vector2</span><span class="p">.</span><span class="nf">new</span><span class="p">(</span><span class="mi">680</span><span class="p">,</span><span class="w"> </span><span class="mi">440</span><span class="p">),</span>
+<span class="w">    </span><span class="nv">MinSize</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">Vector2</span><span class="p">.</span><span class="nf">new</span><span class="p">(</span><span class="mi">430</span><span class="p">,</span><span class="w"> </span><span class="mi">300</span><span class="p">),</span>
+<span class="w">    </span><span class="nv">MaxSize</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">Vector2</span><span class="p">.</span><span class="nf">new</span><span class="p">(</span><span class="mi">900</span><span class="p">,</span><span class="w"> </span><span class="mi">650</span><span class="p">),</span>
+<span class="w">    </span><span class="nv">ToggleKey</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">Enum</span><span class="p">.</span><span class="py">KeyCode</span><span class="p">.</span><span class="py">RightShift</span><span class="p">,</span>
+<span class="p">})</span>
+<span class="nv">Window</span><span class="p">:</span><span class="nf">SetSize</span><span class="p">(</span><span class="nv">Vector2</span><span class="p">.</span><span class="nf">new</span><span class="p">(</span><span class="mi">720</span><span class="p">,</span><span class="w"> </span><span class="mi">500</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="nv">Window</span><span class="p">:</span><span class="nf">GetNormalSize</span><span class="p">())</span>
+</code></pre></div><h2 id="window--options">Options</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Window reference table"><table>
+<thead>
+<tr class="header">
+<th>Option</th>
+<th>Type</th>
+<th>Default</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="window--table-4-row-1">
+<td><code>Title</code></td>
+<td><code>string?</code></td>
+<td><code>"AstralFlow UI"</code></td>
+<td>Window title.</td>
+</tr>
+<tr class="even" id="window--table-4-row-2">
+<td><code>Subtitle</code></td>
+<td><code>string?</code></td>
+<td><code>"YOUR WORKSPACE"</code></td>
+<td>Text under the title.</td>
+</tr>
+<tr class="odd" id="window--table-4-row-3">
+<td><code>Icon</code></td>
+<td><code>string?</code></td>
+<td><code>nil</code></td>
+<td>Lucide icon name.</td>
+</tr>
+<tr class="even" id="window--table-4-row-4">
+<td><code>ToggleKey</code></td>
+<td><code>Enum.KeyCode?</code></td>
+<td><code>Enum.KeyCode.RightShift</code></td>
+<td>Keyboard shortcut for visibility.</td>
+</tr>
+<tr class="odd" id="window--table-4-row-5">
+<td><code>Parent</code></td>
+<td><code>Instance?</code></td>
+<td>Local player's <code>PlayerGui</code></td>
+<td>Parent for the window ScreenGui. Use the default for regular Studio
+projects.</td>
+</tr>
+<tr class="even" id="window--table-4-row-6">
+<td><code>Size</code></td>
+<td><code>Vector2?</code></td>
+<td><code>Vector2.new(680, 440)</code></td>
+<td>Starting normal size.</td>
+</tr>
+<tr class="odd" id="window--table-4-row-7">
+<td><code>MinSize</code></td>
+<td><code>Vector2?</code></td>
+<td><code>Vector2.new(430, 300)</code></td>
+<td>Configured minimum size.</td>
+</tr>
+<tr class="even" id="window--table-4-row-8">
+<td><code>MaxSize</code></td>
+<td><code>Vector2?</code></td>
+<td><code>nil</code></td>
+<td>No configured upper limit when omitted.</td>
+</tr>
+<tr class="odd" id="window--table-4-row-9">
+<td><code>Accent</code></td>
+<td><code>Color3?</code></td>
+<td>Theme accent</td>
+<td>Overrides the accent for this window.</td>
+</tr>
+<tr class="even" id="window--table-4-row-10">
+<td><code>Theme</code></td>
+<td><code>string?</code></td>
+<td>Library default</td>
+<td>A registered theme name.</td>
+</tr>
+<tr class="odd" id="window--table-4-row-11">
+<td><code>MaxVisibleNotifications</code></td>
+<td><code>number?</code></td>
+<td>Unchanged</td>
+<td>When supplied, changes the library-wide visible toast limit.</td>
+</tr>
+</tbody>
+</table>
+</div><h2 id="window--public-methods">Public methods</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Window reference table"><table>
+<thead>
+<tr class="header">
+<th>Method</th>
+<th>Parameters and return</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="window--table-6-row-1">
+<td><code>Window:CreateTab</code></td>
+<td><code>(Config: TabConfig): TabObject</code></td>
+</tr>
+<tr class="even" id="window--table-6-row-2">
+<td><code>Window:GetTab</code></td>
+<td><code>(Name: string): TabObject?</code></td>
+</tr>
+<tr class="odd" id="window--table-6-row-3">
+<td><code>Window:GetTabs</code></td>
+<td><code>(): { TabObject }</code></td>
+</tr>
+<tr class="even" id="window--table-6-row-4">
+<td><code>Window:GetActiveTab</code></td>
+<td><code>(): TabObject?</code></td>
+</tr>
+<tr class="odd" id="window--table-6-row-5">
+<td><code>Window:SelectTab</code></td>
+<td><code>(Target: string | TabObject)</code></td>
+</tr>
+<tr class="even" id="window--table-6-row-6">
+<td><code>Window:GetTabCount</code></td>
+<td><code>(): number</code></td>
+</tr>
+<tr class="odd" id="window--table-6-row-7">
+<td><code>Window:RemoveTab</code></td>
+<td><code>(Target: string | TabObject): boolean</code></td>
+</tr>
+<tr class="even" id="window--table-6-row-8">
+<td><code>Window:ClearTabs</code></td>
+<td><code>()</code></td>
+</tr>
+<tr class="odd" id="window--table-6-row-9">
+<td><code>Window:GetActiveDialog</code></td>
+<td><code>(): DialogObject?</code></td>
+</tr>
+<tr class="even" id="window--table-6-row-10">
+<td><code>Window:HasActiveDialog</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="odd" id="window--table-6-row-11">
+<td><code>Window:Dialog</code></td>
+<td><code>(Settings: DialogConfig?): DialogObject</code></td>
+</tr>
+<tr class="even" id="window--table-6-row-12">
+<td><code>Window:DismissDialog</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="odd" id="window--table-6-row-13">
+<td><code>Window:Notify</code></td>
+<td><code>(Config: NotificationConfig?): NotificationObject</code></td>
+</tr>
+<tr class="even" id="window--table-6-row-14">
+<td><code>Window:GetNotifications</code></td>
+<td><code>(): { NotificationObject }</code></td>
+</tr>
+<tr class="odd" id="window--table-6-row-15">
+<td><code>Window:GetNotificationCount</code></td>
+<td><code>(): number</code></td>
+</tr>
+<tr class="even" id="window--table-6-row-16">
+<td><code>Window:ClearNotifications</code></td>
+<td><code>()</code></td>
+</tr>
+<tr class="odd" id="window--table-6-row-17">
+<td><code>Window:SetMaxVisibleNotifications</code></td>
+<td><code>(Value: number)</code></td>
+</tr>
+<tr class="even" id="window--table-6-row-18">
+<td><code>Window:GetMaxVisibleNotifications</code></td>
+<td><code>(): number</code></td>
+</tr>
+<tr class="odd" id="window--table-6-row-19">
+<td><code>Window:GetVisibleNotifications</code></td>
+<td><code>(): { NotificationObject }</code></td>
+</tr>
+<tr class="even" id="window--table-6-row-20">
+<td><code>Window:GetVisibleNotificationCount</code></td>
+<td><code>(): number</code></td>
+</tr>
+<tr class="odd" id="window--table-6-row-21">
+<td><code>Window:GetQueuedNotifications</code></td>
+<td><code>(): { NotificationObject }</code></td>
+</tr>
+<tr class="even" id="window--table-6-row-22">
+<td><code>Window:GetQueuedNotificationCount</code></td>
+<td><code>(): number</code></td>
+</tr>
+<tr class="odd" id="window--table-6-row-23">
+<td><code>Window:SetTitle</code></td>
+<td><code>(title: string)</code></td>
+</tr>
+<tr class="even" id="window--table-6-row-24">
+<td><code>Window:GetIcon</code></td>
+<td><code>(): string?</code></td>
+</tr>
+<tr class="odd" id="window--table-6-row-25">
+<td><code>Window:SetIcon</code></td>
+<td><code>(Name: string?)</code></td>
+</tr>
+<tr class="even" id="window--table-6-row-26">
+<td><code>Window:SetTheme</code></td>
+<td><code>(name: string)</code></td>
+</tr>
+<tr class="odd" id="window--table-6-row-27">
+<td><code>Window:GetTheme</code></td>
+<td><code>(): string</code></td>
+</tr>
+<tr class="even" id="window--table-6-row-28">
+<td><code>Window:GetPalette</code></td>
+<td><code>(): Theme.Palette</code></td>
+</tr>
+<tr class="odd" id="window--table-6-row-29">
+<td><code>Window:SetAccent</code></td>
+<td><code>(accent: Color3)</code></td>
+</tr>
+<tr class="even" id="window--table-6-row-30">
+<td><code>Window:ResetAccent</code></td>
+<td><code>()</code></td>
+</tr>
+<tr class="odd" id="window--table-6-row-31">
+<td><code>Window:IsVisible</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="even" id="window--table-6-row-32">
+<td><code>Window:Show</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="odd" id="window--table-6-row-33">
+<td><code>Window:Hide</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="even" id="window--table-6-row-34">
+<td><code>Window:Toggle</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="odd" id="window--table-6-row-35">
+<td><code>Window:GetKeybinds</code></td>
+<td><code>(): {KeybindBinding}</code></td>
+</tr>
+<tr class="even" id="window--table-6-row-36">
+<td><code>Window:GetKeybindCount</code></td>
+<td><code>(): number</code></td>
+</tr>
+<tr class="odd" id="window--table-6-row-37">
+<td><code>Window:GetToggleKey</code></td>
+<td><code>(): Enum.KeyCode?</code></td>
+</tr>
+<tr class="even" id="window--table-6-row-38">
+<td><code>Window:SetToggleKey</code></td>
+<td><code>(Key: Enum.KeyCode?): boolean</code></td>
+</tr>
+<tr class="odd" id="window--table-6-row-39">
+<td><code>Window:GetSize</code></td>
+<td><code>(): Vector2</code></td>
+</tr>
+<tr class="even" id="window--table-6-row-40">
+<td><code>Window:GetNormalSize</code></td>
+<td><code>(): Vector2</code></td>
+</tr>
+<tr class="odd" id="window--table-6-row-41">
+<td><code>Window:SetSize</code></td>
+<td><code>(Size: Vector2): boolean</code></td>
+</tr>
+<tr class="even" id="window--table-6-row-42">
+<td><code>Window:GetMinSize</code></td>
+<td><code>(): Vector2</code></td>
+</tr>
+<tr class="odd" id="window--table-6-row-43">
+<td><code>Window:GetMaxSize</code></td>
+<td><code>(): Vector2?</code></td>
+</tr>
+<tr class="even" id="window--table-6-row-44">
+<td><code>Window:GetSizeConstraints</code></td>
+<td><code>(): (Vector2, Vector2?)</code></td>
+</tr>
+<tr class="odd" id="window--table-6-row-45">
+<td><code>Window:SetMinSize</code></td>
+<td><code>(Size: Vector2): boolean</code></td>
+</tr>
+<tr class="even" id="window--table-6-row-46">
+<td><code>Window:SetMaxSize</code></td>
+<td><code>(Size: Vector2?): boolean</code></td>
+</tr>
+<tr class="odd" id="window--table-6-row-47">
+<td><code>Window:SetSizeConstraints</code></td>
+<td><code>(MinSize: Vector2, MaxSize: Vector2?): boolean</code></td>
+</tr>
+<tr class="even" id="window--table-6-row-48">
+<td><code>Window:Minimize</code></td>
+<td><code>()</code></td>
+</tr>
+<tr class="odd" id="window--table-6-row-49">
+<td><code>Window:Maximize</code></td>
+<td><code>()</code></td>
+</tr>
+<tr class="even" id="window--table-6-row-50">
+<td><code>Window:Restore</code></td>
+<td><code>()</code></td>
+</tr>
+<tr class="odd" id="window--table-6-row-51">
+<td><code>Window:Close</code></td>
+<td><code>()</code></td>
+</tr>
+<tr class="even" id="window--table-6-row-52">
+<td><code>Window:Destroy</code></td>
+<td><code>()</code> Alias for <code>Window:Close()</code>.</td>
+</tr>
+</tbody>
+</table>
+</div><h2 id="window--sizing-behavior">Sizing behavior</h2>
+<ul>
+<li><code>Size</code>, <code>MinSize</code>, and <code>MaxSize</code>
+use <code>Vector2</code> with positive, finite values on both axes. A
+maximum must be at least the minimum on both axes. The constructor
+clamps the requested size to the configured bounds. Runtime resizing
+also takes the viewport into account.</li>
+<li><code>GetSize()</code> reads the current frame dimensions.
+<code>GetNormalSize()</code> reads the saved dimensions used by Restore,
+even when the window is minimized or maximized.</li>
+<li><code>SetSize()</code> reports whether the resolved normal geometry
+changed. It preserves hidden/minimized/maximized state; in maximized
+mode, the new normal size takes effect on Restore. The bounds setters
+report whether the configuration changed. Closed windows return
+<code>false</code> for these setters.</li>
+<li><code>SetSizeConstraints(min, max)</code> validates both limits
+before applying either. Pass <code>nil</code> as the maximum to remove
+the configured cap, or use <code>SetMaxSize(nil)</code>. Keep the
+minimum and maximum in a single call if setting them separately would
+produce an invalid pair.</li>
+<li>A window drag or resize can use mouse or touch on this snapshot.
+Portrait/landscape layout and the floating mobile visibility button are
+not part of this API snapshot.</li>
+</ul>
+<h2 id="window--lifecycle-and-state">Lifecycle and state</h2>
+<ul>
+<li>The X control calls <code>Hide()</code>, not <code>Close()</code>.
+<code>Close()</code> and <code>Destroy()</code> permanently destroy the
+window.</li>
+<li><code>Show()</code>, <code>Hide()</code>, and <code>Toggle()</code>
+return true when the visibility changes; otherwise false.</li>
+<li>Hide preserves position, size, selected tab, theme, component
+values, and minimize/maximize state.</li>
+<li>Active modal dialogs block hiding; opening a modal while hidden is
+rejected.</li>
+<li>Hiding cancels recording and pointer gestures in that window;
+assigned component hotkeys remain active.</li>
+<li>RightShift is the default toggle key. Supply <code>ToggleKey</code>
+in configuration or call <code>SetToggleKey()</code> at runtime.
+Constructor nil means default; runtime nil disables toggling. Invalid
+keys raise a validation error without changing the previous binding. An
+unchanged or policy-rejected assignment returns false.</li>
+<li>A shared dispatcher gives recording exclusive ownership of the
+entire keypress. Focused TextBoxes, processed input and mounted modals
+suppress window toggles and component activation.</li>
+<li>Duplicate assignments trigger multiple actions under the default
+Allow policy. Reject and Replace constrain subsequent assignments.</li>
+<li>State properties: <code>IsMinimized</code>,
+<code>IsMaximized</code>, <code>IsClosed</code> (booleans).</li>
+</ul>
+<div class="pagination"><a href="#library"><small>← Previous</small><b>Library</b></a><a class="next" href="#tab"><small>Next →</small><b>Tab</b></a></div></article><article class="doc-page" id="tab" data-title="Tab" data-group="Core API" hidden><div class="breadcrumb">Core API <span>/</span> Tab</div><h1>Tab</h1><p class="page-lead">Create pages and navigate between tabs.</p><blockquote>
+<p>A navigation entry with one page of sections.</p>
+</blockquote>
+<div class="code-block"><div class="code-header"><span><i></i> Luau</span><button class="copy" type="button"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg><span>Copy</span></button></div><pre><code><span class="kd">local</span><span class="w"> </span><span class="nv">Tab</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">Window</span><span class="p">:</span><span class="nf">CreateTab</span><span class="p">({</span><span class="w"> </span><span class="nv">Name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Main"</span><span class="p">,</span><span class="w"> </span><span class="nv">Icon</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"settings"</span><span class="w"> </span><span class="p">})</span>
+<span class="nv">Window</span><span class="p">:</span><span class="nf">SelectTab</span><span class="p">(</span><span class="nv">Tab</span><span class="p">)</span>
+</code></pre></div><h2 id="tab--options">Options</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Tab reference table"><table>
+<thead>
+<tr class="header">
+<th>Option</th>
+<th>Type</th>
+<th>Default</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="tab--table-4-row-1">
+<td><code>Name</code></td>
+<td><code>string</code></td>
+<td>required</td>
+<td>Sidebar label and tab name.</td>
+</tr>
+<tr class="even" id="tab--table-4-row-2">
+<td><code>Icon</code></td>
+<td><code>string?</code></td>
+<td><code>nil</code></td>
+<td>Lucide icon name.</td>
+</tr>
+</tbody>
+</table>
+</div><div class="table-wrap" tabindex="0" role="region" aria-label="Tab reference table"><table>
+<thead>
+<tr class="header">
+<th>Method</th>
+<th>Parameters and return</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="tab--table-5-row-1">
+<td><code>Tab:CreateSection</code></td>
+<td><code>(Config: SectionConfig): SectionObject</code></td>
+</tr>
+<tr class="even" id="tab--table-5-row-2">
+<td><code>Tab:GetSection</code></td>
+<td><code>(Name: string): SectionObject?</code></td>
+</tr>
+<tr class="odd" id="tab--table-5-row-3">
+<td><code>Tab:GetSections</code></td>
+<td><code>(): { SectionObject }</code></td>
+</tr>
+<tr class="even" id="tab--table-5-row-4">
+<td><code>Tab:GetSectionCount</code></td>
+<td><code>(): number</code></td>
+</tr>
+<tr class="odd" id="tab--table-5-row-5">
+<td><code>Tab:RemoveSection</code></td>
+<td><code>(Target: string | SectionObject): boolean</code></td>
+</tr>
+<tr class="even" id="tab--table-5-row-6">
+<td><code>Tab:ClearSections</code></td>
+<td><code>()</code></td>
+</tr>
+<tr class="odd" id="tab--table-5-row-7">
+<td><code>Tab:IsDestroyed</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="even" id="tab--table-5-row-8">
+<td><code>Tab:Destroy</code></td>
+<td><code>()</code></td>
+</tr>
+</tbody>
+</table>
+</div><div class="pagination"><a href="#window"><small>← Previous</small><b>Window</b></a><a class="next" href="#section"><small>Next →</small><b>Section</b></a></div></article><article class="doc-page" id="section" data-title="Section" data-group="Core API" hidden><div class="breadcrumb">Core API <span>/</span> Section</div><h1>Section</h1><p class="page-lead">Organize related controls into sections.</p><blockquote>
+<p>A group of controls on a tab.</p>
+</blockquote>
+<div class="code-block"><div class="code-header"><span><i></i> Luau</span><button class="copy" type="button"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg><span>Copy</span></button></div><pre><code><span class="kd">local</span><span class="w"> </span><span class="nv">Section</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">Tab</span><span class="p">:</span><span class="nf">CreateSection</span><span class="p">({</span><span class="w"> </span><span class="nv">Name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"General"</span><span class="w"> </span><span class="p">})</span>
+<span class="nv">Section</span><span class="p">:</span><span class="nf">SetVisible</span><span class="p">(</span><span class="kc">true</span><span class="p">)</span>
+</code></pre></div><h2 id="section--options">Options</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Section reference table"><table>
+<thead>
+<tr class="header">
+<th>Option</th>
+<th>Type</th>
+<th>Default</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="section--table-4-row-1">
+<td><code>Name</code></td>
+<td><code>string</code></td>
+<td>required</td>
+<td>Section heading and name.</td>
+</tr>
+<tr class="even" id="section--table-4-row-2">
+<td><code>Icon</code></td>
+<td><code>string?</code></td>
+<td><code>nil</code></td>
+<td>Lucide icon name.</td>
+</tr>
+</tbody>
+</table>
+</div><div class="table-wrap" tabindex="0" role="region" aria-label="Section reference table"><table>
+<thead>
+<tr class="header">
+<th>Method</th>
+<th>Parameters and return</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="section--table-5-row-1">
+<td><code>Section:SetVisible</code></td>
+<td><code>(Visible: boolean)</code></td>
+</tr>
+<tr class="even" id="section--table-5-row-2">
+<td><code>Section:IsVisible</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="odd" id="section--table-5-row-3">
+<td><code>Section:GetPalette</code></td>
+<td><code>(): Theme.Palette</code></td>
+</tr>
+<tr class="even" id="section--table-5-row-4">
+<td><code>Section:CreateButton</code></td>
+<td><code>(Config: ButtonConfig): ButtonObject</code></td>
+</tr>
+<tr class="odd" id="section--table-5-row-5">
+<td><code>Section:CreateToggle</code></td>
+<td><code>(Config: ToggleConfig): ToggleObject</code></td>
+</tr>
+<tr class="even" id="section--table-5-row-6">
+<td><code>Section:CreateSlider</code></td>
+<td><code>(Config: SliderConfig): SliderObject</code></td>
+</tr>
+<tr class="odd" id="section--table-5-row-7">
+<td><code>Section:CreateInput</code></td>
+<td><code>(Config: InputConfig): InputObject</code></td>
+</tr>
+<tr class="even" id="section--table-5-row-8">
+<td><code>Section:CreateDropdown</code></td>
+<td><code>(Config: DropdownConfig): DropdownObject</code></td>
+</tr>
+<tr class="odd" id="section--table-5-row-9">
+<td><code>Section:CreateLabel</code></td>
+<td><code>(Config: LabelConfig): LabelObject</code></td>
+</tr>
+<tr class="even" id="section--table-5-row-10">
+<td><code>Section:CreateParagraph</code></td>
+<td><code>(Config: ParagraphConfig): ParagraphObject</code></td>
+</tr>
+<tr class="odd" id="section--table-5-row-11">
+<td><code>Section:CreateDivider</code></td>
+<td><code>(Config: DividerConfig?): DividerObject</code></td>
+</tr>
+<tr class="even" id="section--table-5-row-12">
+<td><code>Section:CreateKeybind</code></td>
+<td><code>(Config: KeybindConfig): KeybindObject</code></td>
+</tr>
+<tr class="odd" id="section--table-5-row-13">
+<td><code>Section:CreateColorPicker</code></td>
+<td><code>(Config: ColorPickerConfig): ColorPickerObject</code></td>
+</tr>
+<tr class="even" id="section--table-5-row-14">
+<td><code>Section:CreateProgressBar</code></td>
+<td><code>(Config: ProgressBarConfig): ProgressBarObject</code></td>
+</tr>
+<tr class="odd" id="section--table-5-row-15">
+<td><code>Section:ColorPicker</code></td>
+<td><code>(Config: ColorPickerConfig): ColorPickerObject</code></td>
+</tr>
+<tr class="even" id="section--table-5-row-16">
+<td><code>Section:GetComponent</code></td>
+<td><code>(Name: string): ComponentObject?</code></td>
+</tr>
+<tr class="odd" id="section--table-5-row-17">
+<td><code>Section:GetComponents</code></td>
+<td><code>(): { ComponentObject }</code></td>
+</tr>
+<tr class="even" id="section--table-5-row-18">
+<td><code>Section:GetComponentCount</code></td>
+<td><code>(): number</code></td>
+</tr>
+<tr class="odd" id="section--table-5-row-19">
+<td><code>Section:RemoveComponent</code></td>
+<td><code>(Target: string | ComponentObject): boolean</code></td>
+</tr>
+<tr class="even" id="section--table-5-row-20">
+<td><code>Section:ClearComponents</code></td>
+<td><code>()</code></td>
+</tr>
+<tr class="odd" id="section--table-5-row-21">
+<td><code>Section:Destroy</code></td>
+<td><code>()</code></td>
+</tr>
+</tbody>
+</table>
+</div><p>Component lookup and removal accept the documented name/object
+targets. Section theme and accent changes propagate automatically to
+registered components. The <code>IsDestroyed</code> boolean property
+indicates section destruction.</p>
+<div class="pagination"><a href="#tab"><small>← Previous</small><b>Tab</b></a><a class="next" href="#components"><small>Next →</small><b>Components</b></a></div></article><article class="doc-page" id="components" data-title="Components" data-group="Components" hidden><div class="breadcrumb">Components <span>/</span> Components</div><h1>Components</h1><p class="page-lead">Explore the full collection of documented controls.</p><p>Every component inherits the following BaseComponent methods. The
+common configuration requires <code>Name</code> and accepts optional
+<code>Visible</code> and <code>Enabled</code>; Divider is the exception,
+with an optional name.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Components reference table"><table>
+<thead>
+<tr class="header">
+<th>Option</th>
+<th>Type</th>
+<th>Default</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="components--table-2-row-1">
+<td><code>Name</code></td>
+<td><code>string</code></td>
+<td>required</td>
+<td>Display name.</td>
+</tr>
+<tr class="even" id="components--table-2-row-2">
+<td><code>Visible</code></td>
+<td><code>boolean?</code></td>
+<td><code>true</code></td>
+<td>Whether the control is drawn.</td>
+</tr>
+<tr class="odd" id="components--table-2-row-3">
+<td><code>Enabled</code></td>
+<td><code>boolean?</code></td>
+<td><code>true</code></td>
+<td>Whether the control accepts interaction.</td>
+</tr>
+</tbody>
+</table>
+</div><div class="table-wrap" tabindex="0" role="region" aria-label="Components reference table"><table>
+<thead>
+<tr class="header">
+<th>Method</th>
+<th>Parameters and return</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="components--table-3-row-1">
+<td><code>Component:GetPalette</code></td>
+<td><code>(): Theme.Palette</code></td>
+</tr>
+<tr class="even" id="components--table-3-row-2">
+<td><code>Component:GetName</code></td>
+<td><code>(): string</code></td>
+</tr>
+<tr class="odd" id="components--table-3-row-3">
+<td><code>Component:GetType</code></td>
+<td><code>(): string</code></td>
+</tr>
+<tr class="even" id="components--table-3-row-4">
+<td><code>Component:SetVisible</code></td>
+<td><code>(Visible: boolean)</code></td>
+</tr>
+<tr class="odd" id="components--table-3-row-5">
+<td><code>Component:IsVisible</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="even" id="components--table-3-row-6">
+<td><code>Component:SetEnabled</code></td>
+<td><code>(Enabled: boolean)</code></td>
+</tr>
+<tr class="odd" id="components--table-3-row-7">
+<td><code>Component:IsEnabled</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="even" id="components--table-3-row-8">
+<td><code>Component:IsDestroyed</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="odd" id="components--table-3-row-9">
+<td><code>Component:Destroy</code></td>
+<td><code>()</code></td>
+</tr>
+</tbody>
+</table>
+</div><div class="cards component-cards"><a class="card" href="#button"><span class="card-kicker">COMPONENT</span><strong>Button <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></strong><span>Configuration, example and public methods.</span></a><a class="card" href="#toggle"><span class="card-kicker">COMPONENT</span><strong>Toggle <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></strong><span>Configuration, example and public methods.</span></a><a class="card" href="#slider"><span class="card-kicker">COMPONENT</span><strong>Slider <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></strong><span>Configuration, example and public methods.</span></a><a class="card" href="#input"><span class="card-kicker">COMPONENT</span><strong>Input <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></strong><span>Configuration, example and public methods.</span></a><a class="card" href="#dropdown"><span class="card-kicker">COMPONENT</span><strong>Dropdown <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></strong><span>Configuration, example and public methods.</span></a><a class="card" href="#label"><span class="card-kicker">COMPONENT</span><strong>Label <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></strong><span>Configuration, example and public methods.</span></a><a class="card" href="#paragraph"><span class="card-kicker">COMPONENT</span><strong>Paragraph <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></strong><span>Configuration, example and public methods.</span></a><a class="card" href="#divider"><span class="card-kicker">COMPONENT</span><strong>Divider <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></strong><span>Configuration, example and public methods.</span></a><a class="card" href="#keybind"><span class="card-kicker">COMPONENT</span><strong>Keybind <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></strong><span>Configuration, example and public methods.</span></a><a class="card" href="#colorpicker"><span class="card-kicker">COMPONENT</span><strong>ColorPicker <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></strong><span>Configuration, example and public methods.</span></a><a class="card" href="#progressbar"><span class="card-kicker">COMPONENT</span><strong>ProgressBar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></strong><span>Configuration, example and public methods.</span></a></div><div class="pagination"><a href="#section"><small>← Previous</small><b>Section</b></a><a class="next" href="#button"><small>Next →</small><b>Button</b></a></div></article><article class="doc-page" id="button" data-title="Button" data-group="Components" hidden><div class="breadcrumb">Components <span>/</span> Button</div><h1>Button</h1><blockquote>
+<p>Runs a callback when pressed.</p>
+</blockquote>
+<div class="code-block"><div class="code-header"><span><i></i> Luau</span><button class="copy" type="button"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg><span>Copy</span></button></div><pre><code><span class="kd">local</span><span class="w"> </span><span class="nv">Button</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">Section</span><span class="p">:</span><span class="nf">CreateButton</span><span class="p">({</span>
+<span class="w">    </span><span class="nv">Name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Save"</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">Icon</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"save"</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">Callback</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kr">function</span><span class="p">()</span><span class="w"> </span><span class="nb">print</span><span class="p">(</span><span class="s2">"Saved"</span><span class="p">)</span><span class="w"> </span><span class="kr">end</span><span class="p">,</span>
+<span class="p">})</span>
+</code></pre></div><p>Create with <code>Section:CreateButton(Config)</code>.</p>
+<h2 id="button--options">Options</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Button reference table"><table>
+<thead>
+<tr class="header">
+<th>Option</th>
+<th>Type</th>
+<th>Default</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="button--table-5-row-1">
+<td><code>Description</code></td>
+<td><code>string?</code></td>
+<td><code>""</code></td>
+<td>Secondary text.</td>
+</tr>
+<tr class="even" id="button--table-5-row-2">
+<td><code>Icon</code></td>
+<td><code>string?</code></td>
+<td><code>nil</code></td>
+<td>Lucide icon name.</td>
+</tr>
+<tr class="odd" id="button--table-5-row-3">
+<td><code>Callback</code></td>
+<td><code>(() -&gt; ())?</code></td>
+<td><code>nil</code></td>
+<td>Function to call on the documented action or value change.</td>
+</tr>
+</tbody>
+</table>
+</div><h2 id="button--additional-public-methods">Additional public methods</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Button reference table"><table>
+<thead>
+<tr class="header">
+<th>Method</th>
+<th>Parameters and return</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="button--table-7-row-1">
+<td><code>Button:SetName</code></td>
+<td><code>(Name: string)</code></td>
+</tr>
+<tr class="even" id="button--table-7-row-2">
+<td><code>Button:SetDescription</code></td>
+<td><code>(Value: string?)</code></td>
+</tr>
+<tr class="odd" id="button--table-7-row-3">
+<td><code>Button:SetIcon</code></td>
+<td><code>(Value: string?)</code></td>
+</tr>
+<tr class="even" id="button--table-7-row-4">
+<td><code>Button:SetCallback</code></td>
+<td><code>(Value: (() -&gt; ())?)</code></td>
+</tr>
+<tr class="odd" id="button--table-7-row-5">
+<td><code>Button:Fire</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+</tbody>
+</table>
+</div><div class="pagination"><a href="#components"><small>← Previous</small><b>Components</b></a><a class="next" href="#toggle"><small>Next →</small><b>Toggle</b></a></div></article><article class="doc-page" id="toggle" data-title="Toggle" data-group="Components" hidden><div class="breadcrumb">Components <span>/</span> Toggle</div><h1>Toggle</h1><blockquote>
+<p>An on/off control.</p>
+</blockquote>
+<div class="code-block"><div class="code-header"><span><i></i> Luau</span><button class="copy" type="button"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg><span>Copy</span></button></div><pre><code><span class="kd">local</span><span class="w"> </span><span class="nv">Toggle</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">Section</span><span class="p">:</span><span class="nf">CreateToggle</span><span class="p">({</span>
+<span class="w">    </span><span class="nv">Name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Show hints"</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">Default</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">Callback</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kr">function</span><span class="p">(</span><span class="nv">Enabled</span><span class="p">)</span><span class="w"> </span><span class="nb">print</span><span class="p">(</span><span class="nv">Enabled</span><span class="p">)</span><span class="w"> </span><span class="kr">end</span><span class="p">,</span>
+<span class="p">})</span>
+<span class="nv">Toggle</span><span class="p">:</span><span class="nf">SetValue</span><span class="p">(</span><span class="kc">false</span><span class="p">)</span>
+</code></pre></div><p>Create with <code>Section:CreateToggle(Config)</code>.</p>
+<h2 id="toggle--options">Options</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Toggle reference table"><table>
+<thead>
+<tr class="header">
+<th>Option</th>
+<th>Type</th>
+<th>Default</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="toggle--table-5-row-1">
+<td><code>Description</code></td>
+<td><code>string?</code></td>
+<td><code>""</code></td>
+<td>Secondary text.</td>
+</tr>
+<tr class="even" id="toggle--table-5-row-2">
+<td><code>Icon</code></td>
+<td><code>string?</code></td>
+<td><code>nil</code></td>
+<td>Lucide icon name.</td>
+</tr>
+<tr class="odd" id="toggle--table-5-row-3">
+<td><code>Default</code></td>
+<td><code>boolean?</code></td>
+<td><code>false</code></td>
+<td>Initial checked state.</td>
+</tr>
+<tr class="even" id="toggle--table-5-row-4">
+<td><code>Callback</code></td>
+<td><code>((boolean) -&gt; ())?</code></td>
+<td><code>nil</code></td>
+<td>Function to call on the documented action or value change.</td>
+</tr>
+</tbody>
+</table>
+</div><h2 id="toggle--additional-public-methods">Additional public methods</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Toggle reference table"><table>
+<thead>
+<tr class="header">
+<th>Method</th>
+<th>Parameters and return</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="toggle--table-7-row-1">
+<td><code>Toggle:GetValue</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="even" id="toggle--table-7-row-2">
+<td><code>Toggle:SetValue</code></td>
+<td><code>(NewValue: boolean, Silent: boolean?): boolean</code></td>
+</tr>
+<tr class="odd" id="toggle--table-7-row-3">
+<td><code>Toggle:Toggle</code></td>
+<td><code>(Silent: boolean?): boolean</code></td>
+</tr>
+<tr class="even" id="toggle--table-7-row-4">
+<td><code>Toggle:SetName</code></td>
+<td><code>(Name: string)</code></td>
+</tr>
+<tr class="odd" id="toggle--table-7-row-5">
+<td><code>Toggle:SetDescription</code></td>
+<td><code>(NewDescription: string?)</code></td>
+</tr>
+<tr class="even" id="toggle--table-7-row-6">
+<td><code>Toggle:SetIcon</code></td>
+<td><code>(NewIcon: string?)</code></td>
+</tr>
+<tr class="odd" id="toggle--table-7-row-7">
+<td><code>Toggle:SetCallback</code></td>
+<td><code>(NewCallback: ((boolean) -&gt; ())?)</code></td>
+</tr>
+</tbody>
+</table>
+</div><div class="pagination"><a href="#button"><small>← Previous</small><b>Button</b></a><a class="next" href="#slider"><small>Next →</small><b>Slider</b></a></div></article><article class="doc-page" id="slider" data-title="Slider" data-group="Components" hidden><div class="breadcrumb">Components <span>/</span> Slider</div><h1>Slider</h1><blockquote>
+<p>A draggable control for a stepped number.</p>
+</blockquote>
+<div class="code-block"><div class="code-header"><span><i></i> Luau</span><button class="copy" type="button"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg><span>Copy</span></button></div><pre><code><span class="kd">local</span><span class="w"> </span><span class="nv">Slider</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">Section</span><span class="p">:</span><span class="nf">CreateSlider</span><span class="p">({</span>
+<span class="w">    </span><span class="nv">Name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Volume"</span><span class="p">,</span><span class="w"> </span><span class="nv">Min</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="nv">Max</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">100</span><span class="p">,</span><span class="w"> </span><span class="nv">Default</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">50</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">Increment</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">5</span><span class="p">,</span><span class="w"> </span><span class="nv">Suffix</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"%"</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">Callback</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kr">function</span><span class="p">(</span><span class="nv">Value</span><span class="p">)</span><span class="w"> </span><span class="nb">print</span><span class="p">(</span><span class="nv">Value</span><span class="p">)</span><span class="w"> </span><span class="kr">end</span><span class="p">,</span>
+<span class="p">})</span>
+</code></pre></div><p>Create with <code>Section:CreateSlider(Config)</code>.</p>
+<h2 id="slider--options">Options</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Slider reference table"><table>
+<thead>
+<tr class="header">
+<th>Option</th>
+<th>Type</th>
+<th>Default</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="slider--table-5-row-1">
+<td><code>Description</code></td>
+<td><code>string?</code></td>
+<td><code>""</code></td>
+<td>Secondary text.</td>
+</tr>
+<tr class="even" id="slider--table-5-row-2">
+<td><code>Icon</code></td>
+<td><code>string?</code></td>
+<td><code>nil</code></td>
+<td>Lucide icon name.</td>
+</tr>
+<tr class="odd" id="slider--table-5-row-3">
+<td><code>Min</code></td>
+<td><code>number?</code></td>
+<td><code>0</code></td>
+<td>Lowest value.</td>
+</tr>
+<tr class="even" id="slider--table-5-row-4">
+<td><code>Max</code></td>
+<td><code>number?</code></td>
+<td><code>100</code></td>
+<td>Highest value.</td>
+</tr>
+<tr class="odd" id="slider--table-5-row-5">
+<td><code>Default</code></td>
+<td><code>number?</code></td>
+<td><code>Min</code></td>
+<td>Initial value.</td>
+</tr>
+<tr class="even" id="slider--table-5-row-6">
+<td><code>Increment</code></td>
+<td><code>number?</code></td>
+<td><code>1</code></td>
+<td>Step size.</td>
+</tr>
+<tr class="odd" id="slider--table-5-row-7">
+<td><code>Suffix</code></td>
+<td><code>string?</code></td>
+<td><code>""</code></td>
+<td>Text appended to the value.</td>
+</tr>
+<tr class="even" id="slider--table-5-row-8">
+<td><code>Callback</code></td>
+<td><code>((number) -&gt; ())?</code></td>
+<td><code>nil</code></td>
+<td>Function to call on the documented action or value change.</td>
+</tr>
+</tbody>
+</table>
+</div><h2 id="slider--additional-public-methods">Additional public methods</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Slider reference table"><table>
+<thead>
+<tr class="header">
+<th>Method</th>
+<th>Parameters and return</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="slider--table-7-row-1">
+<td><code>Slider:GetValue</code></td>
+<td><code>(): number</code></td>
+</tr>
+<tr class="even" id="slider--table-7-row-2">
+<td><code>Slider:SetValue</code></td>
+<td><code>(NewValue: number, Silent: boolean?): boolean</code></td>
+</tr>
+<tr class="odd" id="slider--table-7-row-3">
+<td><code>Slider:GetRange</code></td>
+<td><code>(): (number, number)</code></td>
+</tr>
+<tr class="even" id="slider--table-7-row-4">
+<td><code>Slider:SetRange</code></td>
+<td><code>(NewMin: number, NewMax: number, Silent: boolean?)</code></td>
+</tr>
+<tr class="odd" id="slider--table-7-row-5">
+<td><code>Slider:GetIncrement</code></td>
+<td><code>(): number</code></td>
+</tr>
+<tr class="even" id="slider--table-7-row-6">
+<td><code>Slider:SetIncrement</code></td>
+<td><code>(NewIncrement: number, Silent: boolean?)</code></td>
+</tr>
+<tr class="odd" id="slider--table-7-row-7">
+<td><code>Slider:SetSuffix</code></td>
+<td><code>(NewSuffix: string)</code></td>
+</tr>
+<tr class="even" id="slider--table-7-row-8">
+<td><code>Slider:SetName</code></td>
+<td><code>(Name: string)</code></td>
+</tr>
+<tr class="odd" id="slider--table-7-row-9">
+<td><code>Slider:SetDescription</code></td>
+<td><code>(NewDescription: string?)</code></td>
+</tr>
+<tr class="even" id="slider--table-7-row-10">
+<td><code>Slider:SetIcon</code></td>
+<td><code>(NewIcon: string?)</code></td>
+</tr>
+<tr class="odd" id="slider--table-7-row-11">
+<td><code>Slider:SetCallback</code></td>
+<td><code>(NewCallback: ((number) -&gt; ())?)</code></td>
+</tr>
+</tbody>
+</table>
+</div><div class="pagination"><a href="#toggle"><small>← Previous</small><b>Toggle</b></a><a class="next" href="#input"><small>Next →</small><b>Input</b></a></div></article><article class="doc-page" id="input" data-title="Input" data-group="Components" hidden><div class="breadcrumb">Components <span>/</span> Input</div><h1>Input</h1><blockquote>
+<p>A text field that can report changes or submissions.</p>
+</blockquote>
+<div class="code-block"><div class="code-header"><span><i></i> Luau</span><button class="copy" type="button"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg><span>Copy</span></button></div><pre><code><span class="kd">local</span><span class="w"> </span><span class="nv">Input</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">Section</span><span class="p">:</span><span class="nf">CreateInput</span><span class="p">({</span>
+<span class="w">    </span><span class="nv">Name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Display name"</span><span class="p">,</span><span class="w"> </span><span class="nv">Placeholder</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Type a name"</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">MaxLength</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">24</span><span class="p">,</span><span class="w"> </span><span class="nv">AllowEmpty</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w"> </span><span class="nv">CallbackMode</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Submit"</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">Callback</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kr">function</span><span class="p">(</span><span class="nv">Value</span><span class="p">)</span><span class="w"> </span><span class="nb">print</span><span class="p">(</span><span class="nv">Value</span><span class="p">)</span><span class="w"> </span><span class="kr">end</span><span class="p">,</span>
+<span class="p">})</span>
+</code></pre></div><p>Create with <code>Section:CreateInput(Config)</code>.</p>
+<h2 id="input--options">Options</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Input reference table"><table>
+<thead>
+<tr class="header">
+<th>Option</th>
+<th>Type</th>
+<th>Default</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="input--table-5-row-1">
+<td><code>Description</code></td>
+<td><code>string?</code></td>
+<td><code>""</code></td>
+<td>Secondary text.</td>
+</tr>
+<tr class="even" id="input--table-5-row-2">
+<td><code>Icon</code></td>
+<td><code>string?</code></td>
+<td><code>nil</code></td>
+<td>Lucide icon name.</td>
+</tr>
+<tr class="odd" id="input--table-5-row-3">
+<td><code>Default</code></td>
+<td><code>string?</code></td>
+<td><code>""</code></td>
+<td>Initial value.</td>
+</tr>
+<tr class="even" id="input--table-5-row-4">
+<td><code>Placeholder</code></td>
+<td><code>string?</code></td>
+<td><code>""</code></td>
+<td>Hint shown when empty.</td>
+</tr>
+<tr class="odd" id="input--table-5-row-5">
+<td><code>MaxLength</code></td>
+<td><code>number?</code></td>
+<td><code>nil</code></td>
+<td>Optional length limit.</td>
+</tr>
+<tr class="even" id="input--table-5-row-6">
+<td><code>Numeric</code></td>
+<td><code>boolean?</code></td>
+<td><code>false</code></td>
+<td>Enables numeric input filtering.</td>
+</tr>
+<tr class="odd" id="input--table-5-row-7">
+<td><code>AllowEmpty</code></td>
+<td><code>boolean?</code></td>
+<td><code>true</code></td>
+<td>Whether an empty value is accepted.</td>
+</tr>
+<tr class="even" id="input--table-5-row-8">
+<td><code>ClearOnSubmit</code></td>
+<td><code>boolean?</code></td>
+<td><code>false</code></td>
+<td>Clears after submission. Cannot be used with Changed mode.</td>
+</tr>
+<tr class="odd" id="input--table-5-row-9">
+<td><code>CallbackMode</code></td>
+<td><code>CallbackMode?</code></td>
+<td><code>"Submit"</code></td>
+<td>One of Submit, FocusLost or Changed.</td>
+</tr>
+<tr class="even" id="input--table-5-row-10">
+<td><code>Callback</code></td>
+<td><code>((string) -&gt; ())?</code></td>
+<td><code>nil</code></td>
+<td>Function to call on the documented action or value change.</td>
+</tr>
+</tbody>
+</table>
+</div><h2 id="input--additional-public-methods">Additional public methods</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Input reference table"><table>
+<thead>
+<tr class="header">
+<th>Method</th>
+<th>Parameters and return</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="input--table-7-row-1">
+<td><code>Input:GetValue</code></td>
+<td><code>(): string</code></td>
+</tr>
+<tr class="even" id="input--table-7-row-2">
+<td><code>Input:SetValue</code></td>
+<td><code>(NewValue: string, Silent: boolean?): boolean</code></td>
+</tr>
+<tr class="odd" id="input--table-7-row-3">
+<td><code>Input:Clear</code></td>
+<td><code>(Silent: boolean?): boolean</code></td>
+</tr>
+<tr class="even" id="input--table-7-row-4">
+<td><code>Input:Submit</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="odd" id="input--table-7-row-5">
+<td><code>Input:Focus</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="even" id="input--table-7-row-6">
+<td><code>Input:ReleaseFocus</code></td>
+<td><code>()</code></td>
+</tr>
+<tr class="odd" id="input--table-7-row-7">
+<td><code>Input:IsFocused</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="even" id="input--table-7-row-8">
+<td><code>Input:SetPlaceholder</code></td>
+<td><code>(Placeholder: string)</code></td>
+</tr>
+<tr class="odd" id="input--table-7-row-9">
+<td><code>Input:SetMaxLength</code></td>
+<td><code>(NewMaxLength: number?)</code></td>
+</tr>
+<tr class="even" id="input--table-7-row-10">
+<td><code>Input:SetName</code></td>
+<td><code>(Name: string)</code></td>
+</tr>
+<tr class="odd" id="input--table-7-row-11">
+<td><code>Input:SetDescription</code></td>
+<td><code>(NewDescription: string?)</code></td>
+</tr>
+<tr class="even" id="input--table-7-row-12">
+<td><code>Input:SetIcon</code></td>
+<td><code>(NewIcon: string?)</code></td>
+</tr>
+<tr class="odd" id="input--table-7-row-13">
+<td><code>Input:SetCallback</code></td>
+<td><code>(NewCallback: ((string) -&gt; ())?)</code></td>
+</tr>
+</tbody>
+</table>
+</div><p>Use <code>Submit</code> to react to a submitted value,
+<code>FocusLost</code> to react when the field loses focus, or
+<code>Changed</code> to react as the value changes.</p>
+<div class="pagination"><a href="#slider"><small>← Previous</small><b>Slider</b></a><a class="next" href="#dropdown"><small>Next →</small><b>Dropdown</b></a></div></article><article class="doc-page" id="dropdown" data-title="Dropdown" data-group="Components" hidden><div class="breadcrumb">Components <span>/</span> Dropdown</div><h1>Dropdown</h1><blockquote>
+<p>A list for selecting one or more options.</p>
+</blockquote>
+<div class="code-block"><div class="code-header"><span><i></i> Luau</span><button class="copy" type="button"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg><span>Copy</span></button></div><pre><code><span class="kd">local</span><span class="w"> </span><span class="nv">Dropdown</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">Section</span><span class="p">:</span><span class="nf">CreateDropdown</span><span class="p">({</span>
+<span class="w">    </span><span class="nv">Name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Difficulty"</span><span class="p">,</span><span class="w"> </span><span class="nv">Options</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="s2">"Easy"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Normal"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Hard"</span><span class="p">},</span>
+<span class="w">    </span><span class="nv">Default</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Normal"</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">Callback</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kr">function</span><span class="p">(</span><span class="nv">Choice</span><span class="p">)</span><span class="w"> </span><span class="nb">print</span><span class="p">(</span><span class="nv">Choice</span><span class="p">)</span><span class="w"> </span><span class="kr">end</span><span class="p">,</span>
+<span class="p">})</span>
+</code></pre></div><p>Create with <code>Section:CreateDropdown(Config)</code>.</p>
+<h2 id="dropdown--options">Options</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Dropdown reference table"><table>
+<thead>
+<tr class="header">
+<th>Option</th>
+<th>Type</th>
+<th>Default</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="dropdown--table-5-row-1">
+<td><code>Description</code></td>
+<td><code>string?</code></td>
+<td><code>""</code></td>
+<td>Secondary text.</td>
+</tr>
+<tr class="even" id="dropdown--table-5-row-2">
+<td><code>Icon</code></td>
+<td><code>string?</code></td>
+<td><code>nil</code></td>
+<td>Lucide icon name.</td>
+</tr>
+<tr class="odd" id="dropdown--table-5-row-3">
+<td><code>Options</code></td>
+<td><code>{string}?</code></td>
+<td><code>{}</code></td>
+<td>Available option names.</td>
+</tr>
+<tr class="even" id="dropdown--table-5-row-4">
+<td><code>Default</code></td>
+<td><code>Value</code></td>
+<td>No selection</td>
+<td>String for single select or a list for multi select.</td>
+</tr>
+<tr class="odd" id="dropdown--table-5-row-5">
+<td><code>Multi</code></td>
+<td><code>boolean?</code></td>
+<td><code>false</code></td>
+<td>Allows multiple selections.</td>
+</tr>
+<tr class="even" id="dropdown--table-5-row-6">
+<td><code>Searchable</code></td>
+<td><code>boolean?</code></td>
+<td><code>false</code></td>
+<td>Shows a search field.</td>
+</tr>
+<tr class="odd" id="dropdown--table-5-row-7">
+<td><code>Placeholder</code></td>
+<td><code>string?</code></td>
+<td><code>"Select an option..."</code></td>
+<td>Label before selection.</td>
+</tr>
+<tr class="even" id="dropdown--table-5-row-8">
+<td><code>MaxVisibleOptions</code></td>
+<td><code>number?</code></td>
+<td><code>5</code></td>
+<td>Rows shown before scrolling; integer from 1 to 20.</td>
+</tr>
+<tr class="odd" id="dropdown--table-5-row-9">
+<td><code>CloseOnSelect</code></td>
+<td><code>boolean?</code></td>
+<td><code>not Multi</code></td>
+<td>Closes after choosing an option.</td>
+</tr>
+<tr class="even" id="dropdown--table-5-row-10">
+<td><code>Callback</code></td>
+<td><code>((Value) -&gt; ())?</code></td>
+<td><code>nil</code></td>
+<td>Function to call on the documented action or value change.</td>
+</tr>
+</tbody>
+</table>
+</div><h2 id="dropdown--additional-public-methods">Additional public methods</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Dropdown reference table"><table>
+<thead>
+<tr class="header">
+<th>Method</th>
+<th>Parameters and return</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="dropdown--table-7-row-1">
+<td><code>Dropdown:GetValue</code></td>
+<td><code>(): Value</code></td>
+</tr>
+<tr class="even" id="dropdown--table-7-row-2">
+<td><code>Dropdown:SetValue</code></td>
+<td><code>(NewValue: Value, Silent: boolean?): boolean</code></td>
+</tr>
+<tr class="odd" id="dropdown--table-7-row-3">
+<td><code>Dropdown:Clear</code></td>
+<td><code>(Silent: boolean?): boolean</code></td>
+</tr>
+<tr class="even" id="dropdown--table-7-row-4">
+<td><code>Dropdown:SelectAll</code></td>
+<td><code>(Silent: boolean?): boolean</code></td>
+</tr>
+<tr class="odd" id="dropdown--table-7-row-5">
+<td><code>Dropdown:GetOptions</code></td>
+<td><code>(): {string}</code></td>
+</tr>
+<tr class="even" id="dropdown--table-7-row-6">
+<td><code>Dropdown:HasOption</code></td>
+<td><code>(Option: string): boolean</code></td>
+</tr>
+<tr class="odd" id="dropdown--table-7-row-7">
+<td><code>Dropdown:SetOptions</code></td>
+<td><code>(NewOptions: {string}, Silent: boolean?): boolean</code></td>
+</tr>
+<tr class="even" id="dropdown--table-7-row-8">
+<td><code>Dropdown:AddOption</code></td>
+<td><code>(Option: string): boolean</code></td>
+</tr>
+<tr class="odd" id="dropdown--table-7-row-9">
+<td><code>Dropdown:RemoveOption</code></td>
+<td><code>(Option: string, Silent: boolean?): boolean</code></td>
+</tr>
+<tr class="even" id="dropdown--table-7-row-10">
+<td><code>Dropdown:Open</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="odd" id="dropdown--table-7-row-11">
+<td><code>Dropdown:Close</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="even" id="dropdown--table-7-row-12">
+<td><code>Dropdown:Toggle</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="odd" id="dropdown--table-7-row-13">
+<td><code>Dropdown:IsOpen</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="even" id="dropdown--table-7-row-14">
+<td><code>Dropdown:SetSearch</code></td>
+<td><code>(NewQuery: string)</code></td>
+</tr>
+<tr class="odd" id="dropdown--table-7-row-15">
+<td><code>Dropdown:SetPlaceholder</code></td>
+<td><code>(NewPlaceholder: string)</code></td>
+</tr>
+<tr class="even" id="dropdown--table-7-row-16">
+<td><code>Dropdown:SetName</code></td>
+<td><code>(Name: string)</code></td>
+</tr>
+<tr class="odd" id="dropdown--table-7-row-17">
+<td><code>Dropdown:SetDescription</code></td>
+<td><code>(NewDescription: string?)</code></td>
+</tr>
+<tr class="even" id="dropdown--table-7-row-18">
+<td><code>Dropdown:SetIcon</code></td>
+<td><code>(NewIcon: string?)</code></td>
+</tr>
+<tr class="odd" id="dropdown--table-7-row-19">
+<td><code>Dropdown:SetCallback</code></td>
+<td><code>(NewCallback: ((Value) -&gt; ())?)</code></td>
+</tr>
+</tbody>
+</table>
+</div><p><code>Value</code> is <code>string | {string} | nil</code>.
+Multi-selection accepts a list of selected options.</p>
+<div class="pagination"><a href="#input"><small>← Previous</small><b>Input</b></a><a class="next" href="#label"><small>Next →</small><b>Label</b></a></div></article><article class="doc-page" id="label" data-title="Label" data-group="Components" hidden><div class="breadcrumb">Components <span>/</span> Label</div><h1>Label</h1><blockquote>
+<p>A short line of display text.</p>
+</blockquote>
+<div class="code-block"><div class="code-header"><span><i></i> Luau</span><button class="copy" type="button"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg><span>Copy</span></button></div><pre><code><span class="kd">local</span><span class="w"> </span><span class="nv">Label</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">Section</span><span class="p">:</span><span class="nf">CreateLabel</span><span class="p">({</span><span class="w"> </span><span class="nv">Name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Status"</span><span class="p">,</span><span class="w"> </span><span class="nv">Text</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Ready"</span><span class="w"> </span><span class="p">})</span>
+<span class="nv">Label</span><span class="p">:</span><span class="nf">SetText</span><span class="p">(</span><span class="s2">"Saved"</span><span class="p">)</span>
+</code></pre></div><p>Create with <code>Section:CreateLabel(Config)</code>.</p>
+<h2 id="label--options">Options</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Label reference table"><table>
+<thead>
+<tr class="header">
+<th>Option</th>
+<th>Type</th>
+<th>Default</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="label--table-5-row-1">
+<td><code>Text</code></td>
+<td><code>string?</code></td>
+<td><code>""</code></td>
+<td>Displayed text.</td>
+</tr>
+<tr class="even" id="label--table-5-row-2">
+<td><code>Icon</code></td>
+<td><code>string?</code></td>
+<td><code>nil</code></td>
+<td>Lucide icon name.</td>
+</tr>
+<tr class="odd" id="label--table-5-row-3">
+<td><code>Color</code></td>
+<td><code>Color3?</code></td>
+<td>Theme color</td>
+<td>Optional text color override.</td>
+</tr>
+</tbody>
+</table>
+</div><h2 id="label--additional-public-methods">Additional public methods</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Label reference table"><table>
+<thead>
+<tr class="header">
+<th>Method</th>
+<th>Parameters and return</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="label--table-7-row-1">
+<td><code>Label:GetText</code></td>
+<td><code>(): string</code></td>
+</tr>
+<tr class="even" id="label--table-7-row-2">
+<td><code>Label:SetText</code></td>
+<td><code>(NewText: string)</code></td>
+</tr>
+<tr class="odd" id="label--table-7-row-3">
+<td><code>Label:GetColor</code></td>
+<td><code>(): Color3</code></td>
+</tr>
+<tr class="even" id="label--table-7-row-4">
+<td><code>Label:SetColor</code></td>
+<td><code>(Color: Color3?)</code></td>
+</tr>
+<tr class="odd" id="label--table-7-row-5">
+<td><code>Label:ResetColor</code></td>
+<td><code>()</code></td>
+</tr>
+<tr class="even" id="label--table-7-row-6">
+<td><code>Label:SetName</code></td>
+<td><code>(Name: string)</code></td>
+</tr>
+<tr class="odd" id="label--table-7-row-7">
+<td><code>Label:SetIcon</code></td>
+<td><code>(NewIcon: string?)</code></td>
+</tr>
+</tbody>
+</table>
+</div><div class="pagination"><a href="#dropdown"><small>← Previous</small><b>Dropdown</b></a><a class="next" href="#paragraph"><small>Next →</small><b>Paragraph</b></a></div></article><article class="doc-page" id="paragraph" data-title="Paragraph" data-group="Components" hidden><div class="breadcrumb">Components <span>/</span> Paragraph</div><h1>Paragraph</h1><blockquote>
+<p>A longer block of display text.</p>
+</blockquote>
+<div class="code-block"><div class="code-header"><span><i></i> Luau</span><button class="copy" type="button"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg><span>Copy</span></button></div><pre><code><span class="kd">local</span><span class="w"> </span><span class="nv">Paragraph</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">Section</span><span class="p">:</span><span class="nf">CreateParagraph</span><span class="p">({</span>
+<span class="w">    </span><span class="nv">Name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"About"</span><span class="p">,</span><span class="w"> </span><span class="nv">Text</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Change your settings from the Main tab."</span><span class="p">,</span>
+<span class="p">})</span>
+</code></pre></div><p>Create with <code>Section:CreateParagraph(Config)</code>.</p>
+<h2 id="paragraph--options">Options</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Paragraph reference table"><table>
+<thead>
+<tr class="header">
+<th>Option</th>
+<th>Type</th>
+<th>Default</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="paragraph--table-5-row-1">
+<td><code>Text</code></td>
+<td><code>string?</code></td>
+<td><code>""</code></td>
+<td>Displayed text.</td>
+</tr>
+<tr class="even" id="paragraph--table-5-row-2">
+<td><code>Icon</code></td>
+<td><code>string?</code></td>
+<td><code>nil</code></td>
+<td>Lucide icon name.</td>
+</tr>
+<tr class="odd" id="paragraph--table-5-row-3">
+<td><code>Color</code></td>
+<td><code>Color3?</code></td>
+<td>Theme color</td>
+<td>Optional text color override.</td>
+</tr>
+</tbody>
+</table>
+</div><h2 id="paragraph--additional-public-methods">Additional public methods</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Paragraph reference table"><table>
+<thead>
+<tr class="header">
+<th>Method</th>
+<th>Parameters and return</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="paragraph--table-7-row-1">
+<td><code>Paragraph:GetText</code></td>
+<td><code>(): string</code></td>
+</tr>
+<tr class="even" id="paragraph--table-7-row-2">
+<td><code>Paragraph:SetText</code></td>
+<td><code>(NewText: string)</code></td>
+</tr>
+<tr class="odd" id="paragraph--table-7-row-3">
+<td><code>Paragraph:GetColor</code></td>
+<td><code>(): Color3</code></td>
+</tr>
+<tr class="even" id="paragraph--table-7-row-4">
+<td><code>Paragraph:SetColor</code></td>
+<td><code>(Color: Color3?)</code></td>
+</tr>
+<tr class="odd" id="paragraph--table-7-row-5">
+<td><code>Paragraph:ResetColor</code></td>
+<td><code>()</code></td>
+</tr>
+<tr class="even" id="paragraph--table-7-row-6">
+<td><code>Paragraph:SetName</code></td>
+<td><code>(Name: string)</code></td>
+</tr>
+<tr class="odd" id="paragraph--table-7-row-7">
+<td><code>Paragraph:SetIcon</code></td>
+<td><code>(NewIcon: string?)</code></td>
+</tr>
+</tbody>
+</table>
+</div><div class="pagination"><a href="#label"><small>← Previous</small><b>Label</b></a><a class="next" href="#divider"><small>Next →</small><b>Divider</b></a></div></article><article class="doc-page" id="divider" data-title="Divider" data-group="Components" hidden><div class="breadcrumb">Components <span>/</span> Divider</div><h1>Divider</h1><blockquote>
+<p>A separator with optional text.</p>
+</blockquote>
+<div class="code-block"><div class="code-header"><span><i></i> Luau</span><button class="copy" type="button"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg><span>Copy</span></button></div><pre><code><span class="nv">Section</span><span class="p">:</span><span class="nf">CreateDivider</span><span class="p">()</span>
+<span class="nv">Section</span><span class="p">:</span><span class="nf">CreateDivider</span><span class="p">({</span><span class="w"> </span><span class="nv">Text</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Advanced"</span><span class="w"> </span><span class="p">})</span>
+</code></pre></div><p>Create with <code>Section:CreateDivider(Config?)</code>.</p>
+<h2 id="divider--options">Options</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Divider reference table"><table>
+<thead>
+<tr class="header">
+<th>Option</th>
+<th>Type</th>
+<th>Default</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="divider--table-5-row-1">
+<td><code>Name</code></td>
+<td><code>string?</code></td>
+<td><code>"Divider"</code></td>
+<td>Handle name.</td>
+</tr>
+<tr class="even" id="divider--table-5-row-2">
+<td><code>Text</code></td>
+<td><code>string?</code></td>
+<td>Supplied <code>Name</code>, or empty</td>
+<td>Text shown beside the separator.</td>
+</tr>
+<tr class="odd" id="divider--table-5-row-3">
+<td><code>Color</code></td>
+<td><code>Color3?</code></td>
+<td>Theme color</td>
+<td>Optional color override.</td>
+</tr>
+<tr class="even" id="divider--table-5-row-4">
+<td><code>Visible</code></td>
+<td><code>boolean?</code></td>
+<td><code>true</code></td>
+<td>Whether the control is drawn.</td>
+</tr>
+<tr class="odd" id="divider--table-5-row-5">
+<td><code>Enabled</code></td>
+<td><code>boolean?</code></td>
+<td><code>true</code></td>
+<td>Whether the control accepts interaction.</td>
+</tr>
+</tbody>
+</table>
+</div><h2 id="divider--additional-public-methods">Additional public methods</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Divider reference table"><table>
+<thead>
+<tr class="header">
+<th>Method</th>
+<th>Parameters and return</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="divider--table-7-row-1">
+<td><code>Divider:GetText</code></td>
+<td><code>(): string</code></td>
+</tr>
+<tr class="even" id="divider--table-7-row-2">
+<td><code>Divider:SetText</code></td>
+<td><code>(NewText: string)</code></td>
+</tr>
+<tr class="odd" id="divider--table-7-row-3">
+<td><code>Divider:GetColor</code></td>
+<td><code>(): Color3</code></td>
+</tr>
+<tr class="even" id="divider--table-7-row-4">
+<td><code>Divider:SetColor</code></td>
+<td><code>(Color: Color3?)</code></td>
+</tr>
+<tr class="odd" id="divider--table-7-row-5">
+<td><code>Divider:ResetColor</code></td>
+<td><code>()</code></td>
+</tr>
+<tr class="even" id="divider--table-7-row-6">
+<td><code>Divider:SetName</code></td>
+<td><code>(NewName: string)</code></td>
+</tr>
+</tbody>
+</table>
+</div><p>All options are optional; use <code>Section:CreateDivider()</code>
+for a plain divider.</p>
+<div class="pagination"><a href="#paragraph"><small>← Previous</small><b>Paragraph</b></a><a class="next" href="#keybind"><small>Next →</small><b>Keybind</b></a></div></article><article class="doc-page" id="keybind" data-title="Keybind" data-group="Components" hidden><div class="breadcrumb">Components <span>/</span> Keybind</div><h1>Keybind</h1><p>Create with <code>Section:CreateKeybind(Config)</code>.</p>
+<div class="code-block"><div class="code-header"><span><i></i> Luau</span><button class="copy" type="button"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg><span>Copy</span></button></div><pre><code><span class="kd">local</span><span class="w"> </span><span class="nv">Binding</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">Section</span><span class="p">:</span><span class="nf">CreateKeybind</span><span class="p">({</span>
+<span class="w">    </span><span class="nv">Name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Sprint"</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">Default</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">Enum</span><span class="p">.</span><span class="py">KeyCode</span><span class="p">.</span><span class="py">LeftShift</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">Icon</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"keyboard"</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">Callback</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kr">function</span><span class="p">(</span><span class="nv">Key</span><span class="p">)</span><span class="w"> </span><span class="nb">print</span><span class="p">(</span><span class="s2">"Activated"</span><span class="p">,</span><span class="w"> </span><span class="nv">Key</span><span class="p">.</span><span class="py">Name</span><span class="p">)</span><span class="w"> </span><span class="kr">end</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">OnChanged</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kr">function</span><span class="p">(</span><span class="nv">Key</span><span class="p">)</span><span class="w"> </span><span class="nb">print</span><span class="p">(</span><span class="s2">"Changed"</span><span class="p">,</span><span class="w"> </span><span class="nv">Key</span><span class="w"> </span><span class="ow">and</span><span class="w"> </span><span class="nv">Key</span><span class="p">.</span><span class="py">Name</span><span class="w"> </span><span class="ow">or</span><span class="w"> </span><span class="s2">"None"</span><span class="p">)</span><span class="w"> </span><span class="kr">end</span><span class="p">,</span>
+<span class="p">})</span>
+<span class="nv">Binding</span><span class="p">:</span><span class="nf">SetValue</span><span class="p">(</span><span class="nv">Enum</span><span class="p">.</span><span class="py">KeyCode</span><span class="p">.</span><span class="py">Q</span><span class="p">)</span>
+</code></pre></div><h2 id="keybind--options">Options</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Keybind reference table"><table>
+<thead>
+<tr class="header">
+<th>Option</th>
+<th>Type</th>
+<th>Default</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="keybind--table-4-row-1">
+<td><code>Name</code></td>
+<td><code>string</code></td>
+<td>required</td>
+<td>Display name.</td>
+</tr>
+<tr class="even" id="keybind--table-4-row-2">
+<td><code>Description</code></td>
+<td><code>string?</code></td>
+<td><code>""</code></td>
+<td>Secondary text.</td>
+</tr>
+<tr class="odd" id="keybind--table-4-row-3">
+<td><code>Icon</code></td>
+<td><code>string?</code></td>
+<td><code>nil</code></td>
+<td>Lucide icon name.</td>
+</tr>
+<tr class="even" id="keybind--table-4-row-4">
+<td><code>Default</code></td>
+<td><code>Key?</code></td>
+<td><code>nil</code></td>
+<td>Initial key, or none.</td>
+</tr>
+<tr class="odd" id="keybind--table-4-row-5">
+<td><code>Enabled</code></td>
+<td><code>boolean?</code></td>
+<td><code>true</code></td>
+<td>Whether the control accepts interaction.</td>
+</tr>
+<tr class="even" id="keybind--table-4-row-6">
+<td><code>Visible</code></td>
+<td><code>boolean?</code></td>
+<td><code>true</code></td>
+<td>Whether the control is drawn.</td>
+</tr>
+<tr class="odd" id="keybind--table-4-row-7">
+<td><code>Callback</code></td>
+<td><code>ActivationCallback?</code></td>
+<td><code>nil</code></td>
+<td>Fires on key activation.</td>
+</tr>
+<tr class="even" id="keybind--table-4-row-8">
+<td><code>OnChanged</code></td>
+<td><code>ChangedCallback?</code></td>
+<td><code>nil</code></td>
+<td>Receives the new key or nil when the binding changes.</td>
+</tr>
+</tbody>
+</table>
+</div><h2 id="keybind--additional-public-methods">Additional public methods</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Keybind reference table"><table>
+<thead>
+<tr class="header">
+<th>Method</th>
+<th>Parameters and return</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="keybind--table-6-row-1">
+<td><code>Keybind:GetValue</code></td>
+<td><code>(): Key?</code></td>
+</tr>
+<tr class="even" id="keybind--table-6-row-2">
+<td><code>Keybind:GetDefault</code></td>
+<td><code>(): Key?</code></td>
+</tr>
+<tr class="odd" id="keybind--table-6-row-3">
+<td><code>Keybind:HasConflict</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="even" id="keybind--table-6-row-4">
+<td><code>Keybind:GetConflicts</code></td>
+<td><code>(): {KeybindBinding}</code></td>
+</tr>
+<tr class="odd" id="keybind--table-6-row-5">
+<td><code>Keybind:SetValue</code></td>
+<td><code>(Value: Key?, Silent: boolean?): boolean</code></td>
+</tr>
+<tr class="even" id="keybind--table-6-row-6">
+<td><code>Keybind:Clear</code></td>
+<td><code>(Silent: boolean?): boolean</code></td>
+</tr>
+<tr class="odd" id="keybind--table-6-row-7">
+<td><code>Keybind:Reset</code></td>
+<td><code>(Silent: boolean?): boolean</code></td>
+</tr>
+<tr class="even" id="keybind--table-6-row-8">
+<td><code>Keybind:IsRecording</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="odd" id="keybind--table-6-row-9">
+<td><code>Keybind:StartRecording</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="even" id="keybind--table-6-row-10">
+<td><code>Keybind:CancelRecording</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="odd" id="keybind--table-6-row-11">
+<td><code>Keybind:SetName</code></td>
+<td><code>(Name: string)</code></td>
+</tr>
+<tr class="even" id="keybind--table-6-row-12">
+<td><code>Keybind:SetDescription</code></td>
+<td><code>(Value: string?)</code></td>
+</tr>
+<tr class="odd" id="keybind--table-6-row-13">
+<td><code>Keybind:SetIcon</code></td>
+<td><code>(Value: string?)</code></td>
+</tr>
+<tr class="even" id="keybind--table-6-row-14">
+<td><code>Keybind:SetCallback</code></td>
+<td><code>(Callback: ValueModel.ActivationCallback?)</code></td>
+</tr>
+<tr class="odd" id="keybind--table-6-row-15">
+<td><code>Keybind:SetOnChanged</code></td>
+<td><code>(Callback: ValueModel.ChangedCallback?)</code></td>
+</tr>
+</tbody>
+</table>
+</div><p><code>Key</code> is <code>Enum.KeyCode</code>. <code>Callback</code>
+receives the activated key; <code>OnChanged</code> receives the new key
+or nil. Escape cancels; Backspace clears. Only one row can record at a
+time. Clicking outside the window, switching tabs, hiding/minimizing the
+window or hiding/disabling/destroying the row cancels capture. Processed
+keyboard events, focused text boxes and mounted modal dialogs suppress
+normal activation. Opening a modal cancels recording. Duplicate assigned
+keys activate independently under Allow. Reject and Replace enforce
+policy on subsequent assignments. During recording, a rejected
+non-silent assignment shows Key in use or Window key in use for 1.2
+seconds and permits immediate retry.</p>
+<div class="pagination"><a href="#divider"><small>← Previous</small><b>Divider</b></a><a class="next" href="#colorpicker"><small>Next →</small><b>ColorPicker</b></a></div></article><article class="doc-page" id="colorpicker" data-title="ColorPicker" data-group="Components" hidden><div class="breadcrumb">Components <span>/</span> ColorPicker</div><h1>ColorPicker</h1><p>Create with <code>Section:CreateColorPicker(Config)</code> (alias:
+<code>Section:ColorPicker(Config)</code>).</p>
+<div class="code-block"><div class="code-header"><span><i></i> Luau</span><button class="copy" type="button"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg><span>Copy</span></button></div><pre><code><span class="kd">local</span><span class="w"> </span><span class="nv">Picker</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">Section</span><span class="p">:</span><span class="nf">CreateColorPicker</span><span class="p">({</span>
+<span class="w">    </span><span class="nv">Name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Accent"</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">Icon</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"palette"</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">Default</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">Color3</span><span class="p">.</span><span class="nf">fromRGB</span><span class="p">(</span><span class="mi">139</span><span class="p">,</span><span class="w"> </span><span class="mi">92</span><span class="p">,</span><span class="w"> </span><span class="mi">246</span><span class="p">),</span>
+<span class="w">    </span><span class="nv">Callback</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kr">function</span><span class="p">(</span><span class="nv">Color</span><span class="p">)</span>
+<span class="w">        </span><span class="nv">Window</span><span class="p">:</span><span class="nf">SetAccent</span><span class="p">(</span><span class="nv">Color</span><span class="p">)</span>
+<span class="w">    </span><span class="kr">end</span><span class="p">,</span>
+<span class="p">})</span>
+<span class="nv">Picker</span><span class="p">:</span><span class="nf">SetHex</span><span class="p">(</span><span class="s2">"#FF8800"</span><span class="p">)</span>
+<span class="nv">Picker</span><span class="p">:</span><span class="nf">Reset</span><span class="p">(</span><span class="kc">true</span><span class="p">)</span>
+</code></pre></div><h2 id="colorpicker--options">Options</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="ColorPicker reference table"><table>
+<thead>
+<tr class="header">
+<th>Option</th>
+<th>Type</th>
+<th>Default</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="colorpicker--table-4-row-1">
+<td><code>Description</code></td>
+<td><code>string?</code></td>
+<td><code>""</code></td>
+<td>Secondary text.</td>
+</tr>
+<tr class="even" id="colorpicker--table-4-row-2">
+<td><code>Icon</code></td>
+<td><code>string?</code></td>
+<td><code>nil</code></td>
+<td>Lucide icon name.</td>
+</tr>
+<tr class="odd" id="colorpicker--table-4-row-3">
+<td><code>Default</code></td>
+<td><code>Color3?</code></td>
+<td>White</td>
+<td>Initial selected color.</td>
+</tr>
+<tr class="even" id="colorpicker--table-4-row-4">
+<td><code>Callback</code></td>
+<td><code>((Color3) -&gt; ())?</code></td>
+<td><code>nil</code></td>
+<td>Function to call on the documented action or value change.</td>
+</tr>
+</tbody>
+</table>
+</div><p>Default: white. All base component methods apply.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="ColorPicker reference table"><table>
+<thead>
+<tr class="header">
+<th>Method</th>
+<th>Parameters and return</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="colorpicker--table-6-row-1">
+<td><code>ColorPicker:GetValue</code></td>
+<td><code>(): Color3</code></td>
+</tr>
+<tr class="even" id="colorpicker--table-6-row-2">
+<td><code>ColorPicker:SetValue</code></td>
+<td><code>(Color: Color3, Silent: boolean?): boolean</code></td>
+</tr>
+<tr class="odd" id="colorpicker--table-6-row-3">
+<td><code>ColorPicker:GetDefault</code></td>
+<td><code>(): Color3</code></td>
+</tr>
+<tr class="even" id="colorpicker--table-6-row-4">
+<td><code>ColorPicker:Reset</code></td>
+<td><code>(Silent: boolean?): boolean</code></td>
+</tr>
+<tr class="odd" id="colorpicker--table-6-row-5">
+<td><code>ColorPicker:GetRGB</code></td>
+<td><code>(): (number, number, number)</code></td>
+</tr>
+<tr class="even" id="colorpicker--table-6-row-6">
+<td><code>ColorPicker:SetRGB</code></td>
+<td><code>(R: number, G: number, B: number, Silent: boolean?): boolean</code></td>
+</tr>
+<tr class="odd" id="colorpicker--table-6-row-7">
+<td><code>ColorPicker:GetHSV</code></td>
+<td><code>(): (number, number, number)</code></td>
+</tr>
+<tr class="even" id="colorpicker--table-6-row-8">
+<td><code>ColorPicker:SetHSV</code></td>
+<td><code>(H: number, S: number, V: number, Silent: boolean?): boolean</code></td>
+</tr>
+<tr class="odd" id="colorpicker--table-6-row-9">
+<td><code>ColorPicker:GetHex</code></td>
+<td><code>(): string</code></td>
+</tr>
+<tr class="even" id="colorpicker--table-6-row-10">
+<td><code>ColorPicker:SetHex</code></td>
+<td><code>(Hex: string, Silent: boolean?): boolean</code></td>
+</tr>
+<tr class="odd" id="colorpicker--table-6-row-11">
+<td><code>ColorPicker:Open</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="even" id="colorpicker--table-6-row-12">
+<td><code>ColorPicker:Close</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="odd" id="colorpicker--table-6-row-13">
+<td><code>ColorPicker:Toggle</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="even" id="colorpicker--table-6-row-14">
+<td><code>ColorPicker:IsOpen</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="odd" id="colorpicker--table-6-row-15">
+<td><code>ColorPicker:SetName</code></td>
+<td><code>(Name: string)</code></td>
+</tr>
+<tr class="even" id="colorpicker--table-6-row-16">
+<td><code>ColorPicker:SetDescription</code></td>
+<td><code>(Value: string?)</code></td>
+</tr>
+<tr class="odd" id="colorpicker--table-6-row-17">
+<td><code>ColorPicker:SetIcon</code></td>
+<td><code>(Value: string?)</code></td>
+</tr>
+<tr class="even" id="colorpicker--table-6-row-18">
+<td><code>ColorPicker:SetCallback</code></td>
+<td><code>(Callback: ((Color3) -&gt; ())?)</code></td>
+</tr>
+</tbody>
+</table>
+</div><ul>
+<li>RGB setters accept integers 0–255. RGB getters round to nearest
+byte; the underlying color retains precision.</li>
+<li>HSV accepts 0–1. Hue is retained at gray, and hue/saturation at
+black.</li>
+<li>HEX accepts six hex digits with optional leading hash. Getter
+returns uppercase with hash.</li>
+<li>Setters return true only when the Color3 changes; HSV coordinates
+may change without a Color3 change. Silent suppresses callbacks, not
+visual updates.</li>
+<li>Invalid API inputs raise errors without changing state. Invalid UI
+edits restore the last valid display.</li>
+<li>Valid text edits commit on Enter or ordinary focus loss. Collapse,
+hide, disable and destroy cancel pending edits. Modal interaction is
+blocked.</li>
+<li>Programmatic setters remain available while disabled or hidden;
+destroyed objects are inert.</li>
+<li>Open/Close/Toggle report whether panel state changed; opening is
+blocked while hidden, disabled or a modal is mounted.</li>
+<li>Dragging updates live; callbacks execute after visual
+synchronization. Theme changes never change the selected color.</li>
+</ul>
+<div class="pagination"><a href="#keybind"><small>← Previous</small><b>Keybind</b></a><a class="next" href="#progressbar"><small>Next →</small><b>ProgressBar</b></a></div></article><article class="doc-page" id="progressbar" data-title="ProgressBar" data-group="Components" hidden><div class="breadcrumb">Components <span>/</span> ProgressBar</div><h1>ProgressBar</h1><p>Create with <code>Section:CreateProgressBar(Config)</code>.
+Read-only, programmatically controlled progress.</p>
+<div class="code-block"><div class="code-header"><span><i></i> Luau</span><button class="copy" type="button"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg><span>Copy</span></button></div><pre><code><span class="kd">local</span><span class="w"> </span><span class="nv">P</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">Section</span><span class="p">:</span><span class="nf">CreateProgressBar</span><span class="p">({</span>
+<span class="w">    </span><span class="nv">Name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Loading"</span><span class="p">,</span><span class="w"> </span><span class="nv">Icon</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"download"</span><span class="p">,</span><span class="w"> </span><span class="nv">Max</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">50</span><span class="p">,</span><span class="w"> </span><span class="nv">DisplayMode</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Fraction"</span><span class="p">,</span>
+<span class="p">})</span>
+<span class="nv">P</span><span class="p">:</span><span class="nf">SetValue</span><span class="p">(</span><span class="mi">25</span><span class="p">)</span>
+<span class="nv">P</span><span class="p">:</span><span class="nf">SetIndeterminate</span><span class="p">(</span><span class="kc">true</span><span class="p">)</span>
+<span class="nv">P</span><span class="p">:</span><span class="nf">SetIndeterminate</span><span class="p">(</span><span class="kc">false</span><span class="p">)</span>
+<span class="nv">P</span><span class="p">:</span><span class="nf">Complete</span><span class="p">()</span>
+</code></pre></div><h2 id="progressbar--options">Options</h2>
+<p>Display modes: <code>Percentage</code>, <code>Fraction</code>,
+<code>Value</code>, <code>None</code>.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="ProgressBar reference table"><table>
+<thead>
+<tr class="header">
+<th>Option</th>
+<th>Type</th>
+<th>Default</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="progressbar--table-5-row-1">
+<td><code>Description</code></td>
+<td><code>string?</code></td>
+<td><code>""</code></td>
+<td>Secondary text.</td>
+</tr>
+<tr class="even" id="progressbar--table-5-row-2">
+<td><code>Icon</code></td>
+<td><code>string?</code></td>
+<td><code>nil</code></td>
+<td>Lucide icon name.</td>
+</tr>
+<tr class="odd" id="progressbar--table-5-row-3">
+<td><code>Min</code></td>
+<td><code>number?</code></td>
+<td><code>0</code></td>
+<td>Start of range.</td>
+</tr>
+<tr class="even" id="progressbar--table-5-row-4">
+<td><code>Max</code></td>
+<td><code>number?</code></td>
+<td><code>100</code></td>
+<td>End of range.</td>
+</tr>
+<tr class="odd" id="progressbar--table-5-row-5">
+<td><code>Default</code></td>
+<td><code>number?</code></td>
+<td><code>Min</code></td>
+<td>Initial progress value.</td>
+</tr>
+<tr class="even" id="progressbar--table-5-row-6">
+<td><code>DisplayMode</code></td>
+<td><code>DisplayMode?</code></td>
+<td><code>"Percentage"</code></td>
+<td>Value label format: Percentage, Fraction, Value or None.</td>
+</tr>
+<tr class="odd" id="progressbar--table-5-row-7">
+<td><code>Suffix</code></td>
+<td><code>string?</code></td>
+<td><code>""</code></td>
+<td>Text for Value and Fraction modes.</td>
+</tr>
+<tr class="even" id="progressbar--table-5-row-8">
+<td><code>Precision</code></td>
+<td><code>number?</code></td>
+<td><code>0</code></td>
+<td>Decimal places, from 0 to 6.</td>
+</tr>
+<tr class="odd" id="progressbar--table-5-row-9">
+<td><code>Color</code></td>
+<td><code>Color3?</code></td>
+<td>Theme accent</td>
+<td>Optional shared color for icon, label and fill.</td>
+</tr>
+<tr class="even" id="progressbar--table-5-row-10">
+<td><code>Animated</code></td>
+<td><code>boolean?</code></td>
+<td><code>true</code></td>
+<td>Animates progress changes.</td>
+</tr>
+<tr class="odd" id="progressbar--table-5-row-11">
+<td><code>AnimationDuration</code></td>
+<td><code>number?</code></td>
+<td><code>0.25</code></td>
+<td>Fill animation duration in seconds.</td>
+</tr>
+<tr class="even" id="progressbar--table-5-row-12">
+<td><code>Indeterminate</code></td>
+<td><code>boolean?</code></td>
+<td><code>false</code></td>
+<td>Shows activity without a visible progress value.</td>
+</tr>
+<tr class="odd" id="progressbar--table-5-row-13">
+<td><code>Callback</code></td>
+<td><code>((number) -&gt; ())?</code></td>
+<td><code>nil</code></td>
+<td>Function to call on the documented action or value change.</td>
+</tr>
+</tbody>
+</table>
+</div><p>Defaults: range 0–100, value Min, Percentage, empty suffix, precision
+0, theme accent, animated true, duration 0.25 seconds, indeterminate
+false.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="ProgressBar reference table"><table>
+<thead>
+<tr class="header">
+<th>Method</th>
+<th>Parameters and return</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="progressbar--table-7-row-1">
+<td><code>ProgressBar:GetValue</code></td>
+<td><code>(): number</code></td>
+</tr>
+<tr class="even" id="progressbar--table-7-row-2">
+<td><code>ProgressBar:GetDefault</code></td>
+<td><code>(): number</code></td>
+</tr>
+<tr class="odd" id="progressbar--table-7-row-3">
+<td><code>ProgressBar:SetValue</code></td>
+<td><code>(Value: number, Silent: boolean?): boolean</code></td>
+</tr>
+<tr class="even" id="progressbar--table-7-row-4">
+<td><code>ProgressBar:Increment</code></td>
+<td><code>(Amount: number?, Silent: boolean?): boolean</code></td>
+</tr>
+<tr class="odd" id="progressbar--table-7-row-5">
+<td><code>ProgressBar:Decrement</code></td>
+<td><code>(Amount: number?, Silent: boolean?): boolean</code></td>
+</tr>
+<tr class="even" id="progressbar--table-7-row-6">
+<td><code>ProgressBar:Reset</code></td>
+<td><code>(Silent: boolean?): boolean</code></td>
+</tr>
+<tr class="odd" id="progressbar--table-7-row-7">
+<td><code>ProgressBar:Complete</code></td>
+<td><code>(Silent: boolean?): boolean</code></td>
+</tr>
+<tr class="even" id="progressbar--table-7-row-8">
+<td><code>ProgressBar:IsComplete</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="odd" id="progressbar--table-7-row-9">
+<td><code>ProgressBar:GetRange</code></td>
+<td><code>(): (number, number)</code></td>
+</tr>
+<tr class="even" id="progressbar--table-7-row-10">
+<td><code>ProgressBar:SetRange</code></td>
+<td><code>(Min: number, Max: number, Silent: boolean?): boolean</code></td>
+</tr>
+<tr class="odd" id="progressbar--table-7-row-11">
+<td><code>ProgressBar:GetProgress</code></td>
+<td><code>(): number</code></td>
+</tr>
+<tr class="even" id="progressbar--table-7-row-12">
+<td><code>ProgressBar:SetProgress</code></td>
+<td><code>(Progress: number, Silent: boolean?): boolean</code></td>
+</tr>
+<tr class="odd" id="progressbar--table-7-row-13">
+<td><code>ProgressBar:GetPercentage</code></td>
+<td><code>(): number</code></td>
+</tr>
+<tr class="even" id="progressbar--table-7-row-14">
+<td><code>ProgressBar:SetPercentage</code></td>
+<td><code>(Percentage: number, Silent: boolean?): boolean</code></td>
+</tr>
+<tr class="odd" id="progressbar--table-7-row-15">
+<td><code>ProgressBar:SetDisplayMode</code></td>
+<td><code>(Mode: DisplayMode)</code></td>
+</tr>
+<tr class="even" id="progressbar--table-7-row-16">
+<td><code>ProgressBar:GetDisplayMode</code></td>
+<td><code>(): DisplayMode</code></td>
+</tr>
+<tr class="odd" id="progressbar--table-7-row-17">
+<td><code>ProgressBar:SetSuffix</code></td>
+<td><code>(Suffix: string)</code></td>
+</tr>
+<tr class="even" id="progressbar--table-7-row-18">
+<td><code>ProgressBar:SetPrecision</code></td>
+<td><code>(Precision: number)</code></td>
+</tr>
+<tr class="odd" id="progressbar--table-7-row-19">
+<td><code>ProgressBar:SetAnimated</code></td>
+<td><code>(Animated: boolean)</code></td>
+</tr>
+<tr class="even" id="progressbar--table-7-row-20">
+<td><code>ProgressBar:SetAnimationDuration</code></td>
+<td><code>(Duration: number)</code></td>
+</tr>
+<tr class="odd" id="progressbar--table-7-row-21">
+<td><code>ProgressBar:SetColor</code></td>
+<td><code>(Color: Color3?)</code></td>
+</tr>
+<tr class="even" id="progressbar--table-7-row-22">
+<td><code>ProgressBar:GetColor</code></td>
+<td><code>(): Color3</code></td>
+</tr>
+<tr class="odd" id="progressbar--table-7-row-23">
+<td><code>ProgressBar:SetIndeterminate</code></td>
+<td><code>(Enabled: boolean)</code></td>
+</tr>
+<tr class="even" id="progressbar--table-7-row-24">
+<td><code>ProgressBar:IsIndeterminate</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="odd" id="progressbar--table-7-row-25">
+<td><code>ProgressBar:SetName</code></td>
+<td><code>(Name: string)</code></td>
+</tr>
+<tr class="even" id="progressbar--table-7-row-26">
+<td><code>ProgressBar:SetDescription</code></td>
+<td><code>(Value: string?)</code></td>
+</tr>
+<tr class="odd" id="progressbar--table-7-row-27">
+<td><code>ProgressBar:SetIcon</code></td>
+<td><code>(Value: string?)</code></td>
+</tr>
+<tr class="even" id="progressbar--table-7-row-28">
+<td><code>ProgressBar:SetCallback</code></td>
+<td><code>(Callback: ((number) -&gt; ())?)</code></td>
+</tr>
+</tbody>
+</table>
+</div><p>All base component methods apply. Values clamp to the finite range;
+range must be increasing. Normalized progress clamps to 0–1 and
+percentage to 0–100. Increment/decrement accept finite nonnegative
+amounts, default 1. SetRange reports range changes and invokes callback
+only if current value is clamped. Reset retains the initially clamped
+default, clamped again to current range. Other value setters report
+whether value changed. Silent updates suppress callbacks. Precision 0–6;
+suffix applies to Value and Fraction. Invalid API values raise errors
+without changing state. Labels update immediately; fill animation is
+interruptible and snaps when hidden, disabled or animations are off.
+Indeterminate displays a 30% segment moving in a 1.4s loop and
+Loading... unless mode None; stores values normally and restores
+determinate fill when disabled. Hidden or disabled stops the loop;
+static segment when animations are disabled. SetColor(nil) restores
+theme accent; custom color applies to icon, label and fill, disabled
+visuals muted. GetColor returns effective configured/theme color.
+Destruction releases animations and connections.</p>
+<div class="pagination"><a href="#colorpicker"><small>← Previous</small><b>ColorPicker</b></a><a class="next" href="#notifications"><small>Next →</small><b>Notifications</b></a></div></article><article class="doc-page" id="shared-interaction-and-lifecycle" data-title="Shared interaction and
+lifecycle" data-group="Reference" hidden><div class="breadcrumb">Reference <span>/</span> Shared interaction and
+lifecycle</div><h1>Shared interaction and
+lifecycle</h1><ul>
+<li>Slider dragging, ColorPicker saturation/value and hue dragging, and
+window dragging/resizing share exclusive pointer ownership across
+windows. The first eligible gesture owns the interaction until it ends
+or is canceled.</li>
+<li>On touch devices, only the initiating touch can move or end its
+gesture; unrelated touch events are ignored. Mouse movement and release
+are handled separately.</li>
+<li>Mounting a modal cancels active managed pointer gestures. Losing
+application window focus also releases ownership.</li>
+<li>Hiding, minimizing or closing a window cancels gestures in its
+subtree; hiding/disabling/removing a component or switching away from a
+tab cancels its ineligible gesture.</li>
+<li>Pointer restrictions concern physical interaction, not programmatic
+value setters. Programmatic updates can still be used for
+cross-component callbacks.</li>
+<li>Removing a component, section or tab disposes its descendants as
+applicable. Closing a window removes it from the library registry,
+disposes its modal and descendants, and unregisters its toggle key and
+component keybinds. Closing one window does not clear the shared
+notification queue or destroy unrelated windows/popups.</li>
+<li>Repeated explicit destruction is safe. Component
+<code>IsVisible()</code> reports the component's own visibility flag,
+not the visibility of every ancestor. A hidden parent may suspend or
+cancel interactions even when that flag remains true.</li>
+<li>The interaction manager and diagnostic seams are internal
+implementation details, not public API. Popup motion is separate from
+this managed pointer ownership.</li>
+</ul>
+<div class="pagination"><a href="#standalone-popups"><small>← Previous</small><b>Standalone popups</b></a><a class="next" href="#keybind-management"><small>Next →</small><b>Keybind management</b></a></div></article><article class="doc-page" id="keybind-management" data-title="Keybind management" data-group="Reference" hidden><div class="breadcrumb">Reference <span>/</span> Keybind management</div><h1>Keybind management</h1><h2 id="keybind-management--policies">Policies</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Keybind management reference table"><table>
+<thead>
+<tr class="header">
+<th>Policy</th>
+<th>Assignment behavior</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="keybind-management--table-2-row-1">
+<td>Allow (default)</td>
+<td>Accepts duplicate assignments</td>
+</tr>
+<tr class="even" id="keybind-management--table-2-row-2">
+<td>Reject</td>
+<td>Refuses a key already assigned to another binding</td>
+</tr>
+<tr class="odd" id="keybind-management--table-2-row-3">
+<td>Replace</td>
+<td>Clears conflicting component assignments; refuses any conflict with
+another window toggle key</td>
+</tr>
+</tbody>
+</table>
+</div><p>Policies apply prospectively to constructor defaults, recording,
+SetValue, Reset and SetToggleKey. Conflicting constructors raise an
+error before registration. Conflicting setters return false without
+changing the old value; recording remains active. Silent setters
+suppress replacement callbacks. Changing policy does not resolve
+existing duplicates retroactively and DestroyAll preserves policy.</p>
+<h2 id="keybind-management--public-types">Public types</h2>
+<div class="code-block"><div class="code-header"><span><i></i> Luau</span><button class="copy" type="button"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg><span>Copy</span></button></div><pre><code><span class="nv">export</span><span class="w"> </span><span class="nb">type</span><span class="w"> </span><span class="nv">KeybindConflictPolicy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Allow"</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="s2">"Reject"</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="s2">"Replace"</span>
+<span class="nv">export</span><span class="w"> </span><span class="nb">type</span><span class="w"> </span><span class="nv">KeybindBindingKind</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"WindowToggle"</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="s2">"Component"</span>
+<span class="nv">export</span><span class="w"> </span><span class="nb">type</span><span class="w"> </span><span class="nv">KeybindBinding</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nv">Kind</span><span class="p">:</span><span class="w"> </span><span class="py">KeybindBindingKind</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">Object</span><span class="p">:</span><span class="w"> </span><span class="py">any</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">Window</span><span class="p">:</span><span class="w"> </span><span class="py">any</span><span class="err">?</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">Name</span><span class="p">:</span><span class="w"> </span><span class="py">string</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">Key</span><span class="p">:</span><span class="w"> </span><span class="py">Enum</span><span class="p">.</span><span class="py">KeyCode</span><span class="err">?</span><span class="p">,</span>
+<span class="p">}</span>
+<span class="nv">export</span><span class="w"> </span><span class="nb">type</span><span class="w"> </span><span class="nv">KeybindConflict</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nv">Key</span><span class="p">:</span><span class="w"> </span><span class="py">Enum</span><span class="p">.</span><span class="py">KeyCode</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">Bindings</span><span class="p">:</span><span class="w"> </span><span class="err">{</span><span class="py">KeybindBinding</span><span class="p">},</span>
+<span class="p">}</span>
+</code></pre></div><p>Registry results are fresh snapshots, with live object references.
+Counts include unbound entries and each window toggle. Window-scoped
+queries include its own toggle plus its components. Disabled and hidden
+assignments reserve keys; unbound entries do not conflict. Component
+conflict queries exclude the requesting binding. Invalid query keys are
+rejected; nil returns no matches.</p>
+<h2 id="keybind-management--example">Example</h2>
+<div class="code-block"><div class="code-header"><span><i></i> Luau</span><button class="copy" type="button"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg><span>Copy</span></button></div><pre><code><span class="nv">Library</span><span class="p">:</span><span class="nf">SetKeybindConflictPolicy</span><span class="p">(</span><span class="s2">"Reject"</span><span class="p">)</span>
+<span class="kr">for</span><span class="w"> </span><span class="nv">_</span><span class="p">,</span><span class="w"> </span><span class="nv">Group</span><span class="w"> </span><span class="kr">in</span><span class="w"> </span><span class="nv">Library</span><span class="p">:</span><span class="nf">GetKeybindConflicts</span><span class="p">()</span><span class="w"> </span><span class="kr">do</span>
+<span class="w">    </span><span class="nb">print</span><span class="p">(</span><span class="nv">Group</span><span class="p">.</span><span class="py">Key</span><span class="p">.</span><span class="py">Name</span><span class="p">)</span>
+<span class="w">    </span><span class="kr">for</span><span class="w"> </span><span class="nv">_</span><span class="p">,</span><span class="w"> </span><span class="nv">Binding</span><span class="w"> </span><span class="kr">in</span><span class="w"> </span><span class="nv">Group</span><span class="p">.</span><span class="py">Bindings</span><span class="w"> </span><span class="kr">do</span>
+<span class="w">        </span><span class="nb">print</span><span class="p">(</span><span class="nv">Binding</span><span class="p">.</span><span class="py">Kind</span><span class="p">,</span><span class="w"> </span><span class="nv">Binding</span><span class="p">.</span><span class="py">Name</span><span class="p">)</span>
+<span class="w">    </span><span class="kr">end</span>
+<span class="kr">end</span>
+
+<span class="c1">-- Explicitly restore the default policy.</span>
+<span class="nv">Library</span><span class="p">:</span><span class="nf">SetKeybindConflictPolicy</span><span class="p">(</span><span class="s2">"Allow"</span><span class="p">)</span>
+</code></pre></div><div class="pagination"><a href="#shared-interaction-and-lifecycle"><small>← Previous</small><b>Shared interaction and
+lifecycle</b></a><a class="next" href="#shared-types"><small>Next →</small><b>Shared types</b></a></div></article><article class="doc-page" id="notifications" data-title="Notifications" data-group="Overlays" hidden><div class="breadcrumb">Overlays <span>/</span> Notifications</div><h1>Notifications</h1><p class="page-lead">Send feedback with toasts and global notification settings.</p><p>Create using <code>Library:Notify(Config?)</code> or
+<code>Window:Notify(Config?)</code>. Both use one client-local queue
+shared across windows; this does not send notifications to other
+players. <code>Window:ClearNotifications()</code> clears the shared
+queue. Window hiding or closing does not hide or clear global
+notifications. Duration defaults to 5 seconds; 0 creates a persistent
+notification. Default visible capacity is 5. Extra toasts wait in
+arrival order.</p>
+<div class="code-block"><div class="code-header"><span><i></i> Luau</span><button class="copy" type="button"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg><span>Copy</span></button></div><pre><code><span class="kd">local</span><span class="w"> </span><span class="nv">Notification</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">Library</span><span class="p">:</span><span class="nf">Notify</span><span class="p">({</span>
+<span class="w">    </span><span class="nv">Title</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Success"</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">Description</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Settings saved."</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">Type</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Success"</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">Duration</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">5</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">Icon</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"check-circle"</span><span class="p">,</span>
+<span class="p">})</span>
+</code></pre></div><h2 id="notifications--options">Options</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Notifications reference table"><table>
+<thead>
+<tr class="header">
+<th>Option</th>
+<th>Type</th>
+<th>Default</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="notifications--table-4-row-1">
+<td><code>Title</code></td>
+<td><code>string?</code></td>
+<td><code>"Notification"</code></td>
+<td>Toast heading.</td>
+</tr>
+<tr class="even" id="notifications--table-4-row-2">
+<td><code>Description</code></td>
+<td><code>string?</code></td>
+<td><code>""</code></td>
+<td>Secondary text.</td>
+</tr>
+<tr class="odd" id="notifications--table-4-row-3">
+<td><code>Type</code></td>
+<td><code>NotificationType?</code></td>
+<td><code>"Info"</code></td>
+<td>Info, Success, Warning or Error.</td>
+</tr>
+<tr class="even" id="notifications--table-4-row-4">
+<td><code>Duration</code></td>
+<td><code>number?</code></td>
+<td><code>5</code></td>
+<td>Seconds on screen; <code>0</code> keeps it visible until dismissed
+or cleared.</td>
+</tr>
+<tr class="odd" id="notifications--table-4-row-5">
+<td><code>Icon</code></td>
+<td><code>string?</code></td>
+<td>Depends on <code>Type</code></td>
+<td>Optional Lucide icon override.</td>
+</tr>
+</tbody>
+</table>
+</div><div class="code-block"><div class="code-header"><span><i></i> Luau</span><button class="copy" type="button"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg><span>Copy</span></button></div><pre><code><span class="nb">type</span><span class="w"> </span><span class="nv">NotificationType</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Info"</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="s2">"Success"</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="s2">"Warning"</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="s2">"Error"</span>
+<span class="nb">type</span><span class="w"> </span><span class="nv">NotificationState</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Queued"</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="s2">"Entering"</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="s2">"Visible"</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="s2">"Dismissing"</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="s2">"Destroyed"</span>
+</code></pre></div><h2 id="notifications--global-management">Global management</h2>
+<p>The methods below are available on both Library and Window.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Notifications reference table"><table>
+<thead>
+<tr class="header">
+<th>Method</th>
+<th>Parameters and return</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="notifications--table-8-row-1">
+<td><code>Library:Notify</code></td>
+<td><code>(Config: NotificationConfig?): NotificationObject</code></td>
+</tr>
+<tr class="even" id="notifications--table-8-row-2">
+<td><code>Library:GetNotifications</code></td>
+<td><code>(): { NotificationObject }</code></td>
+</tr>
+<tr class="odd" id="notifications--table-8-row-3">
+<td><code>Library:GetNotificationCount</code></td>
+<td><code>(): number</code></td>
+</tr>
+<tr class="even" id="notifications--table-8-row-4">
+<td><code>Library:GetVisibleNotifications</code></td>
+<td><code>(): { NotificationObject }</code></td>
+</tr>
+<tr class="odd" id="notifications--table-8-row-5">
+<td><code>Library:GetVisibleNotificationCount</code></td>
+<td><code>(): number</code></td>
+</tr>
+<tr class="even" id="notifications--table-8-row-6">
+<td><code>Library:GetQueuedNotifications</code></td>
+<td><code>(): { NotificationObject }</code></td>
+</tr>
+<tr class="odd" id="notifications--table-8-row-7">
+<td><code>Library:GetQueuedNotificationCount</code></td>
+<td><code>(): number</code></td>
+</tr>
+<tr class="even" id="notifications--table-8-row-8">
+<td><code>Library:GetMaxVisibleNotifications</code></td>
+<td><code>(): number</code></td>
+</tr>
+<tr class="odd" id="notifications--table-8-row-9">
+<td><code>Library:ClearNotifications</code></td>
+<td><code>()</code></td>
+</tr>
+<tr class="even" id="notifications--table-8-row-10">
+<td><code>Library:SetMaxVisibleNotifications</code></td>
+<td><code>(Value: number)</code></td>
+</tr>
+</tbody>
+</table>
+</div><h2 id="notifications--library-only-configuration">Library-only configuration</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Notifications reference table"><table>
+<thead>
+<tr class="header">
+<th>Option</th>
+<th>Type</th>
+<th>Default</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="notifications--table-10-row-1">
+<td><code>Theme</code></td>
+<td><code>string?</code></td>
+<td>Library theme</td>
+<td>Global toast theme override.</td>
+</tr>
+<tr class="even" id="notifications--table-10-row-2">
+<td><code>Accent</code></td>
+<td><code>Color3?</code></td>
+<td>Theme accent</td>
+<td>Accent override for global notifications.</td>
+</tr>
+<tr class="odd" id="notifications--table-10-row-3">
+<td><code>MaxVisibleNotifications</code></td>
+<td><code>number?</code></td>
+<td><code>5</code></td>
+<td>Visible capacity after reset.</td>
+</tr>
+</tbody>
+</table>
+</div><div class="table-wrap" tabindex="0" role="region" aria-label="Notifications reference table"><table>
+<thead>
+<tr class="header">
+<th>Method</th>
+<th>Parameters and return</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="notifications--table-11-row-1">
+<td><code>Library:ConfigureNotifications</code></td>
+<td><code>(Config: NotificationConfiguration)</code></td>
+</tr>
+<tr class="even" id="notifications--table-11-row-2">
+<td><code>Library:GetNotificationConfiguration</code></td>
+<td><code>(): NotificationConfiguration</code></td>
+</tr>
+<tr class="odd" id="notifications--table-11-row-3">
+<td><code>Library:ResetNotificationConfiguration</code></td>
+<td><code>()</code></td>
+</tr>
+</tbody>
+</table>
+</div><h2 id="notifications--notification-object-methods">Notification object methods</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Notifications reference table"><table>
+<thead>
+<tr class="header">
+<th>Method</th>
+<th>Parameters and return</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="notifications--table-13-row-1">
+<td><code>Notification:GetTitle</code></td>
+<td><code>(): string</code></td>
+</tr>
+<tr class="even" id="notifications--table-13-row-2">
+<td><code>Notification:GetDescription</code></td>
+<td><code>(): string</code></td>
+</tr>
+<tr class="odd" id="notifications--table-13-row-3">
+<td><code>Notification:GetType</code></td>
+<td><code>(): NotificationType</code></td>
+</tr>
+<tr class="even" id="notifications--table-13-row-4">
+<td><code>Notification:GetDuration</code></td>
+<td><code>(): number</code></td>
+</tr>
+<tr class="odd" id="notifications--table-13-row-5">
+<td><code>Notification:GetIcon</code></td>
+<td><code>(): string</code></td>
+</tr>
+<tr class="even" id="notifications--table-13-row-6">
+<td><code>Notification:GetConfig</code></td>
+<td><code>(): ResolvedConfig</code></td>
+</tr>
+<tr class="odd" id="notifications--table-13-row-7">
+<td><code>Notification:SetTitle</code></td>
+<td><code>(Title: string): boolean</code></td>
+</tr>
+<tr class="even" id="notifications--table-13-row-8">
+<td><code>Notification:SetDescription</code></td>
+<td><code>(Description: string): boolean</code></td>
+</tr>
+<tr class="odd" id="notifications--table-13-row-9">
+<td><code>Notification:SetType</code></td>
+<td><code>(Kind: NotificationType): boolean</code></td>
+</tr>
+<tr class="even" id="notifications--table-13-row-10">
+<td><code>Notification:SetIcon</code></td>
+<td><code>(Icon: string?): boolean</code></td>
+</tr>
+<tr class="odd" id="notifications--table-13-row-11">
+<td><code>Notification:SetDuration</code></td>
+<td><code>(Duration: number): boolean</code></td>
+</tr>
+<tr class="even" id="notifications--table-13-row-12">
+<td><code>Notification:ResetTimer</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="odd" id="notifications--table-13-row-13">
+<td><code>Notification:GetColor</code></td>
+<td><code>(): Color3</code></td>
+</tr>
+<tr class="even" id="notifications--table-13-row-14">
+<td><code>Notification:GetIconData</code></td>
+<td><code>(): Icons.IconData?</code></td>
+</tr>
+<tr class="odd" id="notifications--table-13-row-15">
+<td><code>Notification:IsPersistent</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="even" id="notifications--table-13-row-16">
+<td><code>Notification:GetPalette</code></td>
+<td><code>(): Theme.Palette</code></td>
+</tr>
+<tr class="odd" id="notifications--table-13-row-17">
+<td><code>Notification:IsTimerRunning</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="even" id="notifications--table-13-row-18">
+<td><code>Notification:GetRemainingTime</code></td>
+<td><code>(): number</code></td>
+</tr>
+<tr class="odd" id="notifications--table-13-row-19">
+<td><code>Notification:GetProgress</code></td>
+<td><code>(): number</code></td>
+</tr>
+<tr class="even" id="notifications--table-13-row-20">
+<td><code>Notification:GetState</code></td>
+<td><code>(): NotificationState</code></td>
+</tr>
+<tr class="odd" id="notifications--table-13-row-21">
+<td><code>Notification:IsQueued</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="even" id="notifications--table-13-row-22">
+<td><code>Notification:IsEntering</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="odd" id="notifications--table-13-row-23">
+<td><code>Notification:IsDismissing</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="even" id="notifications--table-13-row-24">
+<td><code>Notification:Dismiss</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="odd" id="notifications--table-13-row-25">
+<td><code>Notification:IsDestroyed</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="even" id="notifications--table-13-row-26">
+<td><code>Notification:Destroy</code></td>
+<td><code>()</code></td>
+</tr>
+</tbody>
+</table>
+</div><div class="pagination"><a href="#progressbar"><small>← Previous</small><b>ProgressBar</b></a><a class="next" href="#modal-dialogs"><small>Next →</small><b>Modal dialogs</b></a></div></article><article class="doc-page" id="modal-dialogs" data-title="Modal dialogs" data-group="Overlays" hidden><div class="breadcrumb">Overlays <span>/</span> Modal dialogs</div><h1>Modal dialogs</h1><p class="page-lead">Prompt users for decisions and interactive confirmations.</p><p>Create using <code>Window:Dialog(Config?)</code>. A window owns its
+active modal.</p>
+<div class="code-block"><div class="code-header"><span><i></i> Luau</span><button class="copy" type="button"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg><span>Copy</span></button></div><pre><code><span class="nv">Window</span><span class="p">:</span><span class="nf">Dialog</span><span class="p">({</span>
+<span class="w">    </span><span class="nv">Style</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Confirm"</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">Title</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Confirm action"</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">Description</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Reset your settings?"</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">ConfirmText</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Confirm"</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">CancelText</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Cancel"</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">ConfirmStyle</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Danger"</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">Callback</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kr">function</span><span class="p">(</span><span class="nv">Result</span><span class="p">)</span><span class="w"> </span><span class="nb">print</span><span class="p">(</span><span class="nv">Result</span><span class="p">)</span><span class="w"> </span><span class="kr">end</span><span class="p">,</span>
+<span class="p">})</span>
+</code></pre></div><h2 id="modal-dialogs--options">Options</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Modal dialogs reference table"><table>
+<thead>
+<tr class="header">
+<th>Option</th>
+<th>Type</th>
+<th>Default</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="modal-dialogs--table-4-row-1">
+<td><code>Style</code></td>
+<td><code>DialogStyle?</code></td>
+<td><code>"Info"</code></td>
+<td>Selects the dialog layout and callback contract below.</td>
+</tr>
+<tr class="even" id="modal-dialogs--table-4-row-2">
+<td><code>Title</code></td>
+<td><code>string?</code></td>
+<td><code>"Dialog"</code></td>
+<td>Modal title.</td>
+</tr>
+<tr class="odd" id="modal-dialogs--table-4-row-3">
+<td><code>Description</code></td>
+<td><code>string?</code></td>
+<td><code>""</code></td>
+<td>Secondary text.</td>
+</tr>
+<tr class="even" id="modal-dialogs--table-4-row-4">
+<td><code>Icon</code></td>
+<td><code>string?</code></td>
+<td>Depends on <code>Style</code></td>
+<td>Optional Lucide icon override.</td>
+</tr>
+<tr class="odd" id="modal-dialogs--table-4-row-5">
+<td><code>IconColor</code></td>
+<td><code>Color3?</code></td>
+<td>Theme color</td>
+<td>Optional icon tint override.</td>
+</tr>
+<tr class="even" id="modal-dialogs--table-4-row-6">
+<td><code>Width</code></td>
+<td><code>number?</code></td>
+<td><code>360</code></td>
+<td>Requested modal width.</td>
+</tr>
+<tr class="odd" id="modal-dialogs--table-4-row-7">
+<td><code>ShowCloseButton</code></td>
+<td><code>boolean?</code></td>
+<td><code>true</code></td>
+<td>Shows the close control.</td>
+</tr>
+<tr class="even" id="modal-dialogs--table-4-row-8">
+<td><code>CloseOnBackdrop</code></td>
+<td><code>boolean?</code></td>
+<td><code>false</code></td>
+<td>Allows clicking the backdrop to dismiss.</td>
+</tr>
+<tr class="odd" id="modal-dialogs--table-4-row-9">
+<td><code>CloseOnEscape</code></td>
+<td><code>boolean?</code></td>
+<td><code>true</code></td>
+<td>Allows Escape to dismiss.</td>
+</tr>
+<tr class="even" id="modal-dialogs--table-4-row-10">
+<td><code>Callback</code></td>
+<td><code>ResultCallback?</code></td>
+<td><code>nil</code></td>
+<td>Function to call on the documented action or value change.</td>
+</tr>
+<tr class="odd" id="modal-dialogs--table-4-row-11">
+<td><code>OnClose</code></td>
+<td><code>((CloseReason) -&gt; ())?</code></td>
+<td><code>nil</code></td>
+<td>Receives the close reason.</td>
+</tr>
+<tr class="even" id="modal-dialogs--table-4-row-12">
+<td><code>OnChanged</code></td>
+<td><code>ChangedCallback?</code></td>
+<td><code>nil</code></td>
+<td>Receives value changes for Input and Options.</td>
+</tr>
+<tr class="odd" id="modal-dialogs--table-4-row-13">
+<td><code>ButtonText</code></td>
+<td><code>string?</code></td>
+<td><code>"Okay"</code></td>
+<td>Info action label.</td>
+</tr>
+<tr class="even" id="modal-dialogs--table-4-row-14">
+<td><code>ConfirmText</code></td>
+<td><code>string?</code></td>
+<td><code>"Confirm"</code></td>
+<td>Primary action label; Input defaults to <code>"Submit"</code>.</td>
+</tr>
+<tr class="odd" id="modal-dialogs--table-4-row-15">
+<td><code>CancelText</code></td>
+<td><code>string?</code></td>
+<td><code>"Cancel"</code></td>
+<td>Cancel action label.</td>
+</tr>
+<tr class="even" id="modal-dialogs--table-4-row-16">
+<td><code>ConfirmStyle</code></td>
+<td><code>DialogButtonStyle?</code></td>
+<td><code>"Primary"</code></td>
+<td>Visual style for the confirm action.</td>
+</tr>
+<tr class="odd" id="modal-dialogs--table-4-row-17">
+<td><code>Placeholder</code></td>
+<td><code>string?</code></td>
+<td><code>"Enter a value..."</code></td>
+<td>Input hint text.</td>
+</tr>
+<tr class="even" id="modal-dialogs--table-4-row-18">
+<td><code>Default</code></td>
+<td><code>DialogValue?</code></td>
+<td>Depends on style</td>
+<td>Initial Input or Options value.</td>
+</tr>
+<tr class="odd" id="modal-dialogs--table-4-row-19">
+<td><code>Required</code></td>
+<td><code>boolean?</code></td>
+<td><code>false</code></td>
+<td>Requires a value before submission.</td>
+</tr>
+<tr class="even" id="modal-dialogs--table-4-row-20">
+<td><code>MaxLength</code></td>
+<td><code>number?</code></td>
+<td><code>nil</code></td>
+<td>Optional Input length limit.</td>
+</tr>
+<tr class="odd" id="modal-dialogs--table-4-row-21">
+<td><code>Validate</code></td>
+<td><code>ValidationCallback?</code></td>
+<td><code>nil</code></td>
+<td>Custom validator returning success and an optional error
+message.</td>
+</tr>
+<tr class="even" id="modal-dialogs--table-4-row-22">
+<td><code>Options</code></td>
+<td><code>{ string }?</code></td>
+<td><code>nil</code></td>
+<td>Choices for Options style.</td>
+</tr>
+<tr class="odd" id="modal-dialogs--table-4-row-23">
+<td><code>Multi</code></td>
+<td><code>boolean?</code></td>
+<td><code>false</code></td>
+<td>Enables multiple choices in Options style.</td>
+</tr>
+<tr class="even" id="modal-dialogs--table-4-row-24">
+<td><code>Buttons</code></td>
+<td><code>{ ButtonConfig }?</code></td>
+<td><code>nil</code></td>
+<td>Button definitions for Custom style.</td>
+</tr>
+</tbody>
+</table>
+</div><div class="code-block"><div class="code-header"><span><i></i> Luau</span><button class="copy" type="button"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg><span>Copy</span></button></div><pre><code><span class="nb">type</span><span class="w"> </span><span class="nv">DialogStyle</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Info"</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="s2">"Confirm"</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="s2">"Input"</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="s2">"Options"</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="s2">"Custom"</span>
+<span class="nb">type</span><span class="w"> </span><span class="nv">DialogButtonStyle</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Primary"</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="s2">"Secondary"</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="s2">"Danger"</span>
+<span class="nb">type</span><span class="w"> </span><span class="nv">DialogValue</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">string</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="p">{</span><span class="nv">string</span><span class="p">}</span>
+<span class="nb">type</span><span class="w"> </span><span class="nv">DialogState</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Entering"</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="s2">"Visible"</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="s2">"Dismissing"</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="s2">"Destroyed"</span>
+<span class="nb">type</span><span class="w"> </span><span class="nv">CloseReason</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Button"</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="s2">"CloseButton"</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="s2">"Backdrop"</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="s2">"Escape"</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="s2">"Programmatic"</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="s2">"Replaced"</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="s2">"Minimized"</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="s2">"Destroyed"</span>
+<span class="nb">type</span><span class="w"> </span><span class="nv">ResultCallback</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(...</span><span class="nv">any</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="p">()</span>
+<span class="nb">type</span><span class="w"> </span><span class="nv">ValidationCallback</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="nv">DialogValue</span><span class="err">?</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="p">(</span><span class="nv">boolean</span><span class="p">,</span><span class="w"> </span><span class="nv">string</span><span class="err">?</span><span class="p">)</span>
+<span class="nb">type</span><span class="w"> </span><span class="nv">ChangedCallback</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="nv">DialogValue</span><span class="err">?</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="p">()</span>
+</code></pre></div><p><strong>Custom dialog button options</strong></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Modal dialogs reference table"><table>
+<thead>
+<tr class="header">
+<th>Option</th>
+<th>Type</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="modal-dialogs--table-7-row-1">
+<td><code>Name</code></td>
+<td><code>string</code></td>
+<td>Required button label.</td>
+</tr>
+<tr class="even" id="modal-dialogs--table-7-row-2">
+<td><code>Style</code></td>
+<td><code>"Primary" | "Secondary" | "Danger"</code></td>
+<td>Defaults to Primary.</td>
+</tr>
+<tr class="odd" id="modal-dialogs--table-7-row-3">
+<td><code>Callback</code></td>
+<td><code>(() -&gt; ())?</code></td>
+<td>Runs when clicked.</td>
+</tr>
+<tr class="even" id="modal-dialogs--table-7-row-4">
+<td><code>CloseOnClick</code></td>
+<td><code>boolean?</code></td>
+<td>Whether activation closes the dialog.</td>
+</tr>
+<tr class="odd" id="modal-dialogs--table-7-row-5">
+<td><code>Disabled</code></td>
+<td><code>boolean?</code></td>
+<td>Prevents activation.</td>
+</tr>
+<tr class="even" id="modal-dialogs--table-7-row-6">
+<td><code>Icon</code></td>
+<td><code>string?</code></td>
+<td>Optional Lucide icon name.</td>
+</tr>
+</tbody>
+</table>
+</div><h2 id="modal-dialogs--dialog-style-behavior">Dialog style behavior</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Modal dialogs reference table"><table>
+<thead>
+<tr class="header">
+<th>Style</th>
+<th>Result callback</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="modal-dialogs--table-9-row-1">
+<td>Info</td>
+<td>Called without a result when its action button is activated</td>
+</tr>
+<tr class="even" id="modal-dialogs--table-9-row-2">
+<td>Confirm</td>
+<td>Receives true for Confirm or false for Cancel</td>
+</tr>
+<tr class="odd" id="modal-dialogs--table-9-row-3">
+<td>Input</td>
+<td>Receives the submitted string after validation</td>
+</tr>
+<tr class="even" id="modal-dialogs--table-9-row-4">
+<td>Options</td>
+<td>Receives the submitted option string, nil for an optional unselected
+single choice, or an ordered list of selected strings in multi mode</td>
+</tr>
+<tr class="odd" id="modal-dialogs--table-9-row-5">
+<td>Custom</td>
+<td>Uses each button's own callback; CloseOnClick controls whether the
+modal closes</td>
+</tr>
+</tbody>
+</table>
+</div><p>Dismissal via close button, backdrop, Escape or programmatic
+dismissal is not a successful submission. Input and Options Cancel do
+not invoke a result callback. Required or invalid values prevent
+submission. Options use Lucide circle, circle-dot (single selected) and
+circle-check (multi selected) icons; selection and theme/accent updates
+are reflected immediately. Modal input priority is independent of
+programmatic component updates.</p>
+<h2 id="modal-dialogs--window-modal-management">Window modal management</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Modal dialogs reference table"><table>
+<thead>
+<tr class="header">
+<th>Method</th>
+<th>Parameters and return</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="modal-dialogs--table-12-row-1">
+<td><code>Window:GetActiveDialog</code></td>
+<td><code>(): DialogObject?</code></td>
+</tr>
+<tr class="even" id="modal-dialogs--table-12-row-2">
+<td><code>Window:HasActiveDialog</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="odd" id="modal-dialogs--table-12-row-3">
+<td><code>Window:Dialog</code></td>
+<td><code>(Settings: DialogConfig?): DialogObject</code></td>
+</tr>
+<tr class="even" id="modal-dialogs--table-12-row-4">
+<td><code>Window:DismissDialog</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+</tbody>
+</table>
+</div><h2 id="modal-dialogs--dialog-object-methods">Dialog object methods</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Modal dialogs reference table"><table>
+<thead>
+<tr class="header">
+<th>Method</th>
+<th>Parameters and return</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="modal-dialogs--table-14-row-1">
+<td><code>Dialog:GetStyle</code></td>
+<td><code>(): DialogStyle</code></td>
+</tr>
+<tr class="even" id="modal-dialogs--table-14-row-2">
+<td><code>Dialog:GetTitle</code></td>
+<td><code>(): string</code></td>
+</tr>
+<tr class="odd" id="modal-dialogs--table-14-row-3">
+<td><code>Dialog:GetDescription</code></td>
+<td><code>(): string</code></td>
+</tr>
+<tr class="even" id="modal-dialogs--table-14-row-4">
+<td><code>Dialog:GetIcon</code></td>
+<td><code>(): string</code></td>
+</tr>
+<tr class="odd" id="modal-dialogs--table-14-row-5">
+<td><code>Dialog:GetIconColor</code></td>
+<td><code>(): Color3</code></td>
+</tr>
+<tr class="even" id="modal-dialogs--table-14-row-6">
+<td><code>Dialog:GetIconData</code></td>
+<td><code>(): Icons.IconData?</code></td>
+</tr>
+<tr class="odd" id="modal-dialogs--table-14-row-7">
+<td><code>Dialog:GetWidth</code></td>
+<td><code>(): number</code></td>
+</tr>
+<tr class="even" id="modal-dialogs--table-14-row-8">
+<td><code>Dialog:GetConfig</code></td>
+<td><code>(): ResolvedConfig</code></td>
+</tr>
+<tr class="odd" id="modal-dialogs--table-14-row-9">
+<td><code>Dialog:GetButtons</code></td>
+<td><code>(): { ResolvedButtonConfig }</code></td>
+</tr>
+<tr class="even" id="modal-dialogs--table-14-row-10">
+<td><code>Dialog:GetOptions</code></td>
+<td><code>(): { string }</code></td>
+</tr>
+<tr class="odd" id="modal-dialogs--table-14-row-11">
+<td><code>Dialog:GetDefault</code></td>
+<td><code>(): DialogValue?</code></td>
+</tr>
+<tr class="even" id="modal-dialogs--table-14-row-12">
+<td><code>Dialog:SetTitle</code></td>
+<td><code>(Value: string): boolean</code></td>
+</tr>
+<tr class="odd" id="modal-dialogs--table-14-row-13">
+<td><code>Dialog:SetDescription</code></td>
+<td><code>(Value: string): boolean</code></td>
+</tr>
+<tr class="even" id="modal-dialogs--table-14-row-14">
+<td><code>Dialog:SetIcon</code></td>
+<td><code>(Value: string?): boolean</code></td>
+</tr>
+<tr class="odd" id="modal-dialogs--table-14-row-15">
+<td><code>Dialog:SetIconColor</code></td>
+<td><code>(Value: Color3?): boolean</code></td>
+</tr>
+<tr class="even" id="modal-dialogs--table-14-row-16">
+<td><code>Dialog:SetWidth</code></td>
+<td><code>(Value: number): boolean</code></td>
+</tr>
+<tr class="odd" id="modal-dialogs--table-14-row-17">
+<td><code>Dialog:GetPalette</code></td>
+<td><code>(): Theme.Palette</code></td>
+</tr>
+<tr class="even" id="modal-dialogs--table-14-row-18">
+<td><code>Dialog:GetState</code></td>
+<td><code>(): DialogState</code></td>
+</tr>
+<tr class="odd" id="modal-dialogs--table-14-row-19">
+<td><code>Dialog:IsEntering</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="even" id="modal-dialogs--table-14-row-20">
+<td><code>Dialog:IsVisible</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="odd" id="modal-dialogs--table-14-row-21">
+<td><code>Dialog:IsDismissing</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="even" id="modal-dialogs--table-14-row-22">
+<td><code>Dialog:IsDestroyed</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="odd" id="modal-dialogs--table-14-row-23">
+<td><code>Dialog:GetCloseReason</code></td>
+<td><code>(): CloseReason?</code></td>
+</tr>
+<tr class="even" id="modal-dialogs--table-14-row-24">
+<td><code>Dialog:IsValid</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="odd" id="modal-dialogs--table-14-row-25">
+<td><code>Dialog:GetValidationError</code></td>
+<td><code>(): string?</code></td>
+</tr>
+<tr class="even" id="modal-dialogs--table-14-row-26">
+<td><code>Dialog:GetValue</code></td>
+<td><code>(): DialogValue?</code></td>
+</tr>
+<tr class="odd" id="modal-dialogs--table-14-row-27">
+<td><code>Dialog:SetValue</code></td>
+<td><code>(Value: DialogValue?): boolean</code></td>
+</tr>
+<tr class="even" id="modal-dialogs--table-14-row-28">
+<td><code>Dialog:ResetValue</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="odd" id="modal-dialogs--table-14-row-29">
+<td><code>Dialog:ClearValue</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="even" id="modal-dialogs--table-14-row-30">
+<td><code>Dialog:Submit</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="odd" id="modal-dialogs--table-14-row-31">
+<td><code>Dialog:Dismiss</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="even" id="modal-dialogs--table-14-row-32">
+<td><code>Dialog:Destroy</code></td>
+<td><code>()</code></td>
+</tr>
+</tbody>
+</table>
+</div><div class="pagination"><a href="#notifications"><small>← Previous</small><b>Notifications</b></a><a class="next" href="#standalone-popups"><small>Next →</small><b>Standalone popups</b></a></div></article><article class="doc-page" id="standalone-popups" data-title="Standalone popups" data-group="Overlays" hidden><div class="breadcrumb">Overlays <span>/</span> Standalone popups</div><h1>Standalone popups</h1><p class="page-lead">Create independent, non-blocking popup windows.</p><p>Create using <code>Library:CreatePopup(Config?)</code> or
+<code>Library:Popup(Config?)</code>. Popups are independent of windows
+and do not block the rest of the UI. They render above main windows and
+below modal dialogs.</p>
+<div class="code-block"><div class="code-header"><span><i></i> Luau</span><button class="copy" type="button"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg><span>Copy</span></button></div><pre><code><span class="kd">local</span><span class="w"> </span><span class="nv">Popup</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">Library</span><span class="p">:</span><span class="nf">CreatePopup</span><span class="p">({</span>
+<span class="w">    </span><span class="nv">Title</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Update available"</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">Description</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"A new version is available."</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">Icon</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"package"</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">Size</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">Vector2</span><span class="p">.</span><span class="nf">new</span><span class="p">(</span><span class="mi">400</span><span class="p">,</span><span class="w"> </span><span class="mi">240</span><span class="p">),</span>
+<span class="w">    </span><span class="nv">Draggable</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">Resizable</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">Buttons</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="p">{</span><span class="nv">Name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Later"</span><span class="p">,</span><span class="w"> </span><span class="nv">Style</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Secondary"</span><span class="p">,</span><span class="w"> </span><span class="nv">CloseOnClick</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">true</span><span class="p">},</span>
+<span class="w">        </span><span class="p">{</span><span class="nv">Name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Update"</span><span class="p">,</span><span class="w"> </span><span class="nv">Style</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Primary"</span><span class="p">,</span><span class="w"> </span><span class="nv">Callback</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kr">function</span><span class="p">()</span>
+<span class="w">            </span><span class="nb">print</span><span class="p">(</span><span class="s2">"Updating..."</span><span class="p">)</span>
+<span class="w">        </span><span class="kr">end</span><span class="p">},</span>
+<span class="w">    </span><span class="p">},</span>
+<span class="p">})</span>
+</code></pre></div><h2 id="standalone-popups--options">Options</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Standalone popups reference table"><table>
+<thead>
+<tr class="header">
+<th>Option</th>
+<th>Type</th>
+<th>Default</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="standalone-popups--table-4-row-1">
+<td><code>Title</code></td>
+<td><code>string?</code></td>
+<td><code>"Popup"</code></td>
+<td>Popup title.</td>
+</tr>
+<tr class="even" id="standalone-popups--table-4-row-2">
+<td><code>Description</code></td>
+<td><code>string?</code></td>
+<td><code>""</code></td>
+<td>Secondary text.</td>
+</tr>
+<tr class="odd" id="standalone-popups--table-4-row-3">
+<td><code>Icon</code></td>
+<td><code>string?</code></td>
+<td><code>nil</code></td>
+<td>Lucide icon name.</td>
+</tr>
+<tr class="even" id="standalone-popups--table-4-row-4">
+<td><code>Image</code></td>
+<td><code>string?</code></td>
+<td><code>nil</code></td>
+<td>Optional image.</td>
+</tr>
+<tr class="odd" id="standalone-popups--table-4-row-5">
+<td><code>Theme</code></td>
+<td><code>string?</code></td>
+<td>Library default</td>
+<td>A registered theme name.</td>
+</tr>
+<tr class="even" id="standalone-popups--table-4-row-6">
+<td><code>Accent</code></td>
+<td><code>Color3?</code></td>
+<td>Theme accent</td>
+<td>Popup-specific accent.</td>
+</tr>
+<tr class="odd" id="standalone-popups--table-4-row-7">
+<td><code>Size</code></td>
+<td><code>Vector2?</code></td>
+<td><code>Vector2.new(380, 260)</code></td>
+<td>Default is clamped to bounds; an explicit out-of-range size is
+rejected.</td>
+</tr>
+<tr class="even" id="standalone-popups--table-4-row-8">
+<td><code>MinSize</code></td>
+<td><code>Vector2?</code></td>
+<td><code>Vector2.new(240, 140)</code></td>
+<td>Configured minimum size.</td>
+</tr>
+<tr class="odd" id="standalone-popups--table-4-row-9">
+<td><code>MaxSize</code></td>
+<td><code>Vector2?</code></td>
+<td><code>nil</code></td>
+<td>No configured upper limit when omitted.</td>
+</tr>
+<tr class="even" id="standalone-popups--table-4-row-10">
+<td><code>Position</code></td>
+<td><code>Vector2?</code></td>
+<td>Centered</td>
+<td>Top-left position in pixels.</td>
+</tr>
+<tr class="odd" id="standalone-popups--table-4-row-11">
+<td><code>Parent</code></td>
+<td><code>Instance?</code></td>
+<td>Local player's <code>PlayerGui</code></td>
+<td>Parent for the popup ScreenGui.</td>
+</tr>
+<tr class="even" id="standalone-popups--table-4-row-12">
+<td><code>Draggable</code></td>
+<td><code>boolean?</code></td>
+<td><code>true</code></td>
+<td>Enables dragging.</td>
+</tr>
+<tr class="odd" id="standalone-popups--table-4-row-13">
+<td><code>Resizable</code></td>
+<td><code>boolean?</code></td>
+<td><code>false</code></td>
+<td>Enables resizing.</td>
+</tr>
+<tr class="even" id="standalone-popups--table-4-row-14">
+<td><code>Animations</code></td>
+<td><code>boolean?</code></td>
+<td><code>true</code></td>
+<td>Enables popup transitions.</td>
+</tr>
+<tr class="odd" id="standalone-popups--table-4-row-15">
+<td><code>Buttons</code></td>
+<td><code>{ ButtonConfig }?</code></td>
+<td><code>{}</code></td>
+<td>Action button definitions.</td>
+</tr>
+<tr class="even" id="standalone-popups--table-4-row-16">
+<td><code>OnClose</code></td>
+<td><code>((CloseReason) -&gt; ())?</code></td>
+<td><code>nil</code></td>
+<td>Receives the close reason.</td>
+</tr>
+</tbody>
+</table>
+</div><p><strong>Popup action options</strong></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Standalone popups reference table"><table>
+<thead>
+<tr class="header">
+<th>Option</th>
+<th>Type</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="standalone-popups--table-6-row-1">
+<td><code>Name</code></td>
+<td><code>string</code></td>
+<td>Required button label.</td>
+</tr>
+<tr class="even" id="standalone-popups--table-6-row-2">
+<td><code>Style</code></td>
+<td><code>"Primary" | "Secondary" | "Danger"</code></td>
+<td>Defaults to Primary.</td>
+</tr>
+<tr class="odd" id="standalone-popups--table-6-row-3">
+<td><code>Callback</code></td>
+<td><code>(() -&gt; ())?</code></td>
+<td>Runs when clicked.</td>
+</tr>
+<tr class="even" id="standalone-popups--table-6-row-4">
+<td><code>CloseOnClick</code></td>
+<td><code>boolean?</code></td>
+<td>Whether activation closes the popup.</td>
+</tr>
+<tr class="odd" id="standalone-popups--table-6-row-5">
+<td><code>Disabled</code></td>
+<td><code>boolean?</code></td>
+<td>Prevents activation.</td>
+</tr>
+<tr class="even" id="standalone-popups--table-6-row-6">
+<td><code>Icon</code></td>
+<td><code>string?</code></td>
+<td>Optional Lucide icon name.</td>
+</tr>
+</tbody>
+</table>
+</div><div class="code-block"><div class="code-header"><span><i></i> Luau</span><button class="copy" type="button"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg><span>Copy</span></button></div><pre><code><span class="nb">type</span><span class="w"> </span><span class="nv">ButtonStyle</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Primary"</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="s2">"Secondary"</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="s2">"Danger"</span>
+<span class="nb">type</span><span class="w"> </span><span class="nv">State</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Visible"</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="s2">"Hidden"</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="s2">"Destroyed"</span>
+<span class="nb">type</span><span class="w"> </span><span class="nv">CloseReason</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Closed"</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="s2">"Destroyed"</span>
+</code></pre></div><h2 id="standalone-popups--global-management">Global management</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Standalone popups reference table"><table>
+<thead>
+<tr class="header">
+<th>Method</th>
+<th>Parameters and return</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="standalone-popups--table-9-row-1">
+<td><code>Library:CreatePopup</code></td>
+<td><code>(Config: PopupConfig?): PopupObject</code></td>
+</tr>
+<tr class="even" id="standalone-popups--table-9-row-2">
+<td><code>Library:Popup</code></td>
+<td><code>(Config: PopupConfig?): PopupObject</code></td>
+</tr>
+<tr class="odd" id="standalone-popups--table-9-row-3">
+<td><code>Library:GetPopups</code></td>
+<td><code>(): { PopupObject }</code></td>
+</tr>
+<tr class="even" id="standalone-popups--table-9-row-4">
+<td><code>Library:GetPopupCount</code></td>
+<td><code>(): number</code></td>
+</tr>
+<tr class="odd" id="standalone-popups--table-9-row-5">
+<td><code>Library:DestroyAllPopups</code></td>
+<td><code>()</code></td>
+</tr>
+</tbody>
+</table>
+</div><h2 id="standalone-popups--popup-object-methods">Popup object methods</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Standalone popups reference table"><table>
+<thead>
+<tr class="header">
+<th>Method</th>
+<th>Parameters and return</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd" id="standalone-popups--table-11-row-1">
+<td><code>Popup:BringToFront</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="even" id="standalone-popups--table-11-row-2">
+<td><code>Popup:GetTitle</code></td>
+<td><code>(): string</code></td>
+</tr>
+<tr class="odd" id="standalone-popups--table-11-row-3">
+<td><code>Popup:GetDescription</code></td>
+<td><code>(): string</code></td>
+</tr>
+<tr class="even" id="standalone-popups--table-11-row-4">
+<td><code>Popup:GetIcon</code></td>
+<td><code>(): string?</code></td>
+</tr>
+<tr class="odd" id="standalone-popups--table-11-row-5">
+<td><code>Popup:GetImage</code></td>
+<td><code>(): string?</code></td>
+</tr>
+<tr class="even" id="standalone-popups--table-11-row-6">
+<td><code>Popup:GetSize</code></td>
+<td><code>(): Vector2</code></td>
+</tr>
+<tr class="odd" id="standalone-popups--table-11-row-7">
+<td><code>Popup:GetMinSize</code></td>
+<td><code>(): Vector2</code></td>
+</tr>
+<tr class="even" id="standalone-popups--table-11-row-8">
+<td><code>Popup:GetMaxSize</code></td>
+<td><code>(): Vector2?</code></td>
+</tr>
+<tr class="odd" id="standalone-popups--table-11-row-9">
+<td><code>Popup:GetPosition</code></td>
+<td><code>(): Vector2?</code></td>
+</tr>
+<tr class="even" id="standalone-popups--table-11-row-10">
+<td><code>Popup:IsDraggable</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="odd" id="standalone-popups--table-11-row-11">
+<td><code>Popup:IsResizable</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="even" id="standalone-popups--table-11-row-12">
+<td><code>Popup:GetButtons</code></td>
+<td><code>(): { Button }</code></td>
+</tr>
+<tr class="odd" id="standalone-popups--table-11-row-13">
+<td><code>Popup:GetTheme</code></td>
+<td><code>(): string</code></td>
+</tr>
+<tr class="even" id="standalone-popups--table-11-row-14">
+<td><code>Popup:GetPalette</code></td>
+<td><code>(): Theme.Palette</code></td>
+</tr>
+<tr class="odd" id="standalone-popups--table-11-row-15">
+<td><code>Popup:GetState</code></td>
+<td><code>(): State</code></td>
+</tr>
+<tr class="even" id="standalone-popups--table-11-row-16">
+<td><code>Popup:GetCloseReason</code></td>
+<td><code>(): CloseReason?</code></td>
+</tr>
+<tr class="odd" id="standalone-popups--table-11-row-17">
+<td><code>Popup:IsVisible</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="even" id="standalone-popups--table-11-row-18">
+<td><code>Popup:IsDestroyed</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="odd" id="standalone-popups--table-11-row-19">
+<td><code>Popup:SetTitle</code></td>
+<td><code>(Title: string): boolean</code></td>
+</tr>
+<tr class="even" id="standalone-popups--table-11-row-20">
+<td><code>Popup:SetDescription</code></td>
+<td><code>(Description: string): boolean</code></td>
+</tr>
+<tr class="odd" id="standalone-popups--table-11-row-21">
+<td><code>Popup:SetTheme</code></td>
+<td><code>(Name: string): boolean</code></td>
+</tr>
+<tr class="even" id="standalone-popups--table-11-row-22">
+<td><code>Popup:SetAccent</code></td>
+<td><code>(Accent: Color3?): boolean</code></td>
+</tr>
+<tr class="odd" id="standalone-popups--table-11-row-23">
+<td><code>Popup:Show</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="even" id="standalone-popups--table-11-row-24">
+<td><code>Popup:Hide</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="odd" id="standalone-popups--table-11-row-25">
+<td><code>Popup:Toggle</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="even" id="standalone-popups--table-11-row-26">
+<td><code>Popup:Close</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+<tr class="odd" id="standalone-popups--table-11-row-27">
+<td><code>Popup:Destroy</code></td>
+<td><code>(): boolean</code></td>
+</tr>
+</tbody>
+</table>
+</div><div class="pagination"><a href="#modal-dialogs"><small>← Previous</small><b>Modal dialogs</b></a><a class="next" href="#shared-interaction-and-lifecycle"><small>Next →</small><b>Shared interaction and
+lifecycle</b></a></div></article><article class="doc-page" id="shared-types" data-title="Shared types" data-group="Reference" hidden><div class="breadcrumb">Reference <span>/</span> Shared types</div><h1>Shared types</h1><p class="page-lead">Theme palette and Lucide icon data.</p><h2 id="shared-types--theme-palette">Theme palette</h2>
+<p>Use <code>Window:SetAccent(Color3.fromRGB(...))</code> to customize
+one window. For a reusable theme, start from a built-in palette and
+register it under a new name:</p>
+<div class="code-block"><div class="code-header"><span><i></i> Luau</span><button class="copy" type="button"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg><span>Copy</span></button></div><pre><code><span class="kd">local</span><span class="w"> </span><span class="nv">Palette</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">table</span><span class="p">.</span><span class="nf">clone</span><span class="p">(</span><span class="nv">Library</span><span class="p">:</span><span class="nf">GetTheme</span><span class="p">(</span><span class="s2">"Dark"</span><span class="p">))</span>
+<span class="nv">Palette</span><span class="p">.</span><span class="py">Accent</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">Color3</span><span class="p">.</span><span class="nf">fromRGB</span><span class="p">(</span><span class="mi">139</span><span class="p">,</span><span class="w"> </span><span class="mi">92</span><span class="p">,</span><span class="w"> </span><span class="mi">246</span><span class="p">)</span>
+<span class="nv">Library</span><span class="p">:</span><span class="nf">RegisterTheme</span><span class="p">(</span><span class="s2">"Violet"</span><span class="p">,</span><span class="w"> </span><span class="nv">Palette</span><span class="p">)</span>
+<span class="nv">Library</span><span class="p">:</span><span class="nf">SetTheme</span><span class="p">(</span><span class="s2">"Violet"</span><span class="p">)</span>
+</code></pre></div><div class="code-block"><div class="code-header"><span><i></i> Luau</span><button class="copy" type="button"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg><span>Copy</span></button></div><pre><code><span class="nv">export</span><span class="w"> </span><span class="nb">type</span><span class="w"> </span><span class="nv">Palette</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="p">[</span><span class="nv">string</span><span class="p">]:</span><span class="w"> </span><span class="nv">Color3</span>
+<span class="p">}</span>
+</code></pre></div><h2 id="shared-types--icon-data">Icon data</h2>
+<p>Use a Lucide name such as <code>settings</code> in an
+<code>Icon</code> option. Use <code>Library:HasIcon(Name)</code> to
+verify a name or <code>Library:GetIcons()</code> to list the available
+names.</p>
+<div class="code-block"><div class="code-header"><span><i></i> Luau</span><button class="copy" type="button"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg><span>Copy</span></button></div><pre><code><span class="nv">export</span><span class="w"> </span><span class="nb">type</span><span class="w"> </span><span class="nv">IconData</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nv">Image</span><span class="p">:</span><span class="w"> </span><span class="py">string</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">ImageRectSize</span><span class="p">:</span><span class="w"> </span><span class="py">Vector2</span><span class="p">,</span>
+<span class="w">    </span><span class="nv">ImageRectOffset</span><span class="p">:</span><span class="w"> </span><span class="py">Vector2</span><span class="p">,</span>
+<span class="p">}</span>
+</code></pre></div><div class="pagination"><a href="#keybind-management"><small>← Previous</small><b>Keybind management</b></a><a class="next" href="#whats-outside-this-snapshot"><small>Next →</small><b>What&#x27;s outside this snapshot</b></a></div></article><article class="doc-page" id="whats-outside-this-snapshot" data-title="What&#x27;s outside this snapshot" data-group="Reference" hidden><div class="breadcrumb">Reference <span>/</span> What&#x27;s outside this snapshot</div><h1>What&#x27;s outside this snapshot</h1><p>This reference is pinned to the GitHub branch commit linked above. It
+does not treat later Studio-only touch handoffs as committed API.
+Responsive phone layout, a floating mobile toggle, an optional
+home/loading screen and configuration persistence are outside this
+reference. The official showcase remains separate.</p>
+<div class="pagination"><a href="#shared-types"><small>← Previous</small><b>Shared types</b></a></div></article><footer>Maintained by <a href="https://github.com/ShimiYaBoi">ShimiYaBoi</a> <span>·</span> <a href="reference.md">Source Markdown</a> <span>·</span> <a href="LICENSE">License</a></footer></main><aside class="outline" aria-label="On this page"><h2>ON THIS PAGE</h2><nav id="toc"></nav><div class="outline-card"><span class="status-dot"></span><b>Development is active</b><p>See verified milestones on the live roadmap.</p><a href="../roadmap/">View roadmap ↗</a></div></aside></div><dialog id="search-dialog" aria-label="Search documentation"><div class="search-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><input id="query" type="search" aria-label="Search query" placeholder="Search methods, components, options…" autocomplete="off"><button type="button" id="close-search" aria-label="Close search">Esc</button></div><div id="results" aria-live="polite"></div><div class="search-footer"><span>↑ ↓ navigate · Enter open</span><span>Historical API reference</span></div></dialog><div id="toast" role="status" aria-live="polite"></div><script src="app.js" defer></script></body></html>
