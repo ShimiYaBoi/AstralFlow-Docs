@@ -6,7 +6,7 @@
 
 A modern, modular UI library for Roblox, written in Luau.
 
-[Website](https://shimiyaboi.github.io/AstraFlow-Docs/) · [Source repository](https://github.com/ShimiYaBoi/AstraFlow-UI) · [Live roadmap](https://shimiyaboi.github.io/AstraFlow-UI/) · [Report an issue](https://github.com/ShimiYaBoi/AstraFlow-Docs/issues)
+[Website](https://shimiyaboi.github.io/AstralFlow-Docs/) · [Source repository](https://github.com/ShimiYaBoi/AstraFlow-UI) · [Live roadmap](https://shimiyaboi.github.io/AstralFlow-Docs/roadmap/) · [Report an issue](https://github.com/ShimiYaBoi/AstraFlow-Docs/issues)
 
 </div>
 
@@ -19,7 +19,7 @@ AstraFlow UI is designed to make it easy to create polished, responsive interfac
 This repository is dedicated to the documentation website, separate from the library's source code and distribution.
 
 > [!NOTE]
-> The [documentation landing page](https://shimiyaboi.github.io/AstraFlow-Docs/) is live. The full API documentation is under construction; the development roadmap is available.
+> The [documentation landing page](https://shimiyaboi.github.io/AstralFlow-Docs/) is live. The full API documentation is under construction; the development roadmap is available.
 
 ## Documentation
 
@@ -41,7 +41,7 @@ Each API reference page is intended to include copyable Luau examples, configura
 
 The site is planned for **[Astro Starlight](https://starlight.astro.build/)**, with a dark theme, AstraFlow-inspired violet accents and searchable documentation.
 
-The landing page is published through GitHub Pages. The existing roadmap and its license have been copied into `public/roadmap/`; the [original live roadmap](https://shimiyaboi.github.io/AstraFlow-UI/) remains the current source of milestone progress while we prepare the full Starlight site.
+The landing page is published through GitHub Pages. The [live roadmap](https://shimiyaboi.github.io/AstralFlow-Docs/roadmap/) is published here and updated automatically every four hours when verified progress changes. The canonical HTML and license live in the [`gh-pages/roadmap/`](https://github.com/ShimiYaBoi/AstralFlow-Docs/tree/gh-pages/roadmap) directory. The future Starlight build should use that canonical roadmap rather than a separate snapshot.
 
 ## Contributing
 
